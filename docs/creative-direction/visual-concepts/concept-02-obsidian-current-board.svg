@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Concept 02 Visual Board — Obsidian Current (Nocturnal Editorial Studio) — Bending Waters Africa</title>
+  <desc id="desc">Illustrative conceptual art direction board for Concept 02 Obsidian Current showing dark-first obsidian canvas, warm ivory Belleza typography, Amber terracotta signals, framed warm-limestone light inset proof panel, and light-surface blog polarity switch.</desc>
+  <defs>
+    <style>
+      .f-display { font-family: 'Belleza', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 400; }
+      .f-heading { font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+      .f-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 400; }
+      .f-body-med { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Primary Board Canvas: Deep Obsidian #0A0907 -->
+  <rect width="1600" height="900" fill="#0A0907"/>
+
+  <!-- Top Header Metadata Strip -->
+  <line x1="48" y1="68" x2="1552" y2="68" stroke="#2C2A27" stroke-width="1"/>
+  <rect x="48" y="67" width="36" height="2" fill="#E47B4A"/>
+  <text x="48" y="44" class="f-heading" font-size="11" letter-spacing="2.2" fill="#E47B4A">CONCEPT 02 · DARK-FIRST EVOLUTION  —  OBSIDIAN CURRENT (NOCTURNAL EDITORIAL STUDIO)</text>
+  <text x="1552" y="44" text-anchor="end" class="f-heading" font-size="11" letter-spacing="1.8" fill="#A39B91">BENDING WATERS AFRICA · PHASE 06 ILLUSTRATIVE CONCEPT BOARD</text>
+
+  <!-- LEFT HALF: DARK-FIRST HOMEPAGE + LIGHT INSET PROOF PANEL -->
+  <text x="48" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#A39B91">01 / DARK-FIRST EDITORIAL HERO + FRAMED WARM-LIMESTONE PROOF INSET</text>
+
+  <rect x="48" y="116" width="840" height="718" rx="12" fill="#0E0D0C" stroke="#2C2A27" stroke-width="1.25"/>
+  <line x1="48" y1="154" x2="888" y2="154" stroke="#2C2A27" stroke-width="1"/>
+  <text x="72" y="139" class="f-heading" font-size="11" letter-spacing="1.6" fill="#F5EDE3">BENDING WATERS</text>
+  <text x="345" y="139" class="f-body-med" font-size="10" fill="#C9C0B5">Services</text>
+  <text x="408" y="139" class="f-body-med" font-size="10" fill="#C9C0B5">Ecosystem</text>
+  <text x="482" y="139" class="f-body-med" font-size="10" fill="#C9C0B5">Work</text>
+  <text x="530" y="139" class="f-body-med" font-size="10" fill="#C9C0B5">Real Estate</text>
+  <text x="610" y="139" class="f-body-med" font-size="10" fill="#C9C0B5">Insights</text>
+  <rect x="760" y="125" width="104" height="22" rx="11" fill="#F5EDE3"/>
+  <text x="812" y="139" text-anchor="middle" class="f-body-med" font-size="9.5" fill="#0E0D0C">Let's Talk</text>
+
+  <!-- Dark Editorial Hero -->
+  <text x="76" y="192" class="f-heading" font-size="9.5" letter-spacing="2" fill="#E47B4A">LAGOS · AFRICA  —  DARK-FIRST BRAND CONTINUITY</text>
+  <text x="76" y="236" class="f-display" font-size="40" letter-spacing="-0.8" fill="#F5EDE3">We build strategic growth</text>
+  <text x="76" y="278" class="f-display" font-size="40" letter-spacing="-0.8" fill="#F5EDE3">infrastructure for real</text>
+  <text x="76" y="320" class="f-display" font-size="40" letter-spacing="-0.8" fill="#E47B4A">business outcomes.</text>
+  <text x="76" y="352" class="f-body" font-size="12" fill="#C9C0B5">Cinematic nocturnal poise evolving the live dark canvas with WAAW asymmetry.</text>
+  <rect x="76" y="372" width="168" height="32" rx="16" fill="#F5EDE3"/>
+  <text x="160" y="392" text-anchor="middle" class="f-body-med" font-size="10.5" fill="#0E0D0C">Book a Consultation</text>
+  <text x="262" y="392" class="f-body-med" font-size="10.5" fill="#E47B4A">Explore Selected Work →</text>
+
+  <!-- Twilight Architectural Mood Right Frame -->
+  <rect x="556" y="176" width="304" height="236" rx="6" fill="#141311" stroke="#2C2A27" stroke-width="1"/>
+  <rect x="576" y="196" width="264" height="196" fill="#0A1F2E"/>
+  <rect x="606" y="226" width="90" height="166" fill="#141311"/>
+  <rect x="622" y="246" width="22" height="44" fill="#E47B4A" opacity="0.72"/>
+  <rect x="656" y="246" width="22" height="44" fill="#F5EDE3" opacity="0.35"/>
+  <rect x="716" y="250" width="104" height="142" fill="#1C2630"/>
+  <rect x="734" y="274" width="68" height="26" fill="#C85C2A" opacity="0.85"/>
+  <text x="576" y="405" class="f-heading" font-size="8" letter-spacing="1.4" fill="#A39B91">TWILIGHT ARCHITECTURAL MOOD · ILLUSTRATIVE ONLY</text>
+
+  <!-- Inverted Warm-Limestone Inset Proof Panel (#EFEAE1) -->
+  <rect x="64" y="438" width="808" height="224" rx="14" fill="#EFEAE1"/>
+  <text x="92" y="470" class="f-heading" font-size="9.5" letter-spacing="2" fill="#A84418">02 / INVERTED WARM-LIMESTONE INSET PANEL (PROOF &amp; COMMERCIAL CLARITY)</text>
+  <text x="92" y="504" class="f-display" font-size="27" fill="#0E0D0C">Selected work framed on calm stone to prevent bright-screen glare.</text>
+  <rect x="92" y="524" width="364" height="114" rx="6" fill="#F7F4EE" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="112" y="556" class="f-heading" font-size="9" letter-spacing="1.5" fill="#A84418">BRAND REFRESH &amp; WEB</text>
+  <text x="112" y="584" class="f-display" font-size="20" fill="#0E0D0C">Ama-Zuma Group</text>
+  <text x="112" y="608" class="f-body" font-size="10.5" fill="#4A4641">Matted light stage protects mixed client colour palettes.</text>
+  <rect x="476" y="524" width="368" height="114" rx="6" fill="#F7F4EE" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="496" y="556" class="f-heading" font-size="9" letter-spacing="1.5" fill="#A84418">CONVERSION INFRASTRUCTURE</text>
+  <text x="496" y="584" class="f-display" font-size="20" fill="#0E0D0C">Okpako &amp; Company</text>
+  <text x="496" y="608" class="f-body" font-size="10.5" fill="#4A4641">High-trust Nigerian executive clarity without dark fatigue.</text>
+
+  <!-- Atlantic Slate Ecosystem Band -->
+  <rect x="64" y="680" width="808" height="134" rx="12" fill="#0A1F2E"/>
+  <text x="92" y="712" class="f-heading" font-size="9.5" letter-spacing="2" fill="#E47B4A">03 / ATLANTIC SLATE ECOSYSTEM &amp; BW LABS CHAPTER</text>
+  <text x="92" y="746" class="f-display" font-size="24" fill="#F5EDE3">Five integrated units powered by data &amp; twilight luxury poise.</text>
+  <text x="92" y="776" class="f-body" font-size="11" fill="#C9C0B5">BW Marketing Collective  ·  BW Media  ·  BW Labs  ·  BW Academy  ·  BW Ventures</text>
+  <text x="92" y="798" class="f-body" font-size="10" fill="#A39B91">Note: Long-form /blog/[slug] articles switch polarity to Alabaster Paper (#F7F4EE) for reading comfort.</text>
+
+  <!-- RIGHT HALF: PALETTE, TYPOGRAPHY & TRADE-OFFS -->
+  <text x="924" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#A39B91">02 / DARK-DOMINANT COLOUR ARCHITECTURE (65% DARK / 25% STONE / 10% ACCENT)</text>
+
+  <rect x="924" y="116" width="118" height="106" rx="8" fill="#0A0907" stroke="#2C2A27" stroke-width="1"/>
+  <text x="936" y="190" class="f-heading" font-size="9" fill="#F5EDE3">Obsidian</text>
+  <text x="936" y="206" class="f-body" font-size="8.5" fill="#A39B91">#0A0907*</text>
+
+  <rect x="1052" y="116" width="118" height="106" rx="8" fill="#141311" stroke="#2C2A27" stroke-width="1"/>
+  <text x="1064" y="190" class="f-heading" font-size="9" fill="#F5EDE3">Monolith</text>
+  <text x="1064" y="206" class="f-body" font-size="8.5" fill="#A39B91">#141311</text>
+
+  <rect x="1180" y="116" width="118" height="106" rx="8" fill="#0A1F2E"/>
+  <text x="1192" y="190" class="f-heading" font-size="9" fill="#F5EDE3">Atlantic</text>
+  <text x="1192" y="206" class="f-body" font-size="8.5" fill="#C9C0B5">#0A1F2E*</text>
+
+  <rect x="1308" y="116" width="118" height="106" rx="8" fill="#F5EDE3"/>
+  <text x="1320" y="190" class="f-heading" font-size="9" fill="#0E0D0C">Warm Ivory</text>
+  <text x="1320" y="206" class="f-body" font-size="8.5" fill="#4A4641">#F5EDE3*</text>
+
+  <rect x="1436" y="116" width="116" height="106" rx="8" fill="#E47B4A"/>
+  <text x="1448" y="190" class="f-heading" font-size="9" fill="#0E0D0C">Amber AA</text>
+  <text x="1448" y="206" class="f-body" font-size="8.5" fill="#0E0D0C">#E47B4A</text>
+
+  <!-- Typography on Dark Specimen -->
+  <text x="924" y="258" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#A39B91">03 / LUMINOUS IVORY TYPOGRAPHY ON DARK (MINIMUM SIZE DISCIPLINE)</text>
+  <rect x="924" y="272" width="628" height="226" rx="10" fill="#141311" stroke="#2C2A27" stroke-width="1"/>
+  <text x="952" y="302" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#E47B4A">BELLEZA (400 ONLY · ≥ 28PX FLOOR ON DARK SURFACES)</text>
+  <text x="952" y="346" class="f-display" font-size="34" fill="#F5EDE3">Bending what's possible.</text>
+  <line x1="952" y1="364" x2="1524" y2="364" stroke="#2C2A27" stroke-width="1"/>
+  <text x="952" y="388" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#E47B4A">MONTSERRAT (500–700) — HIGH-CONTRAST INDICES</text>
+  <text x="952" y="414" class="f-heading" font-size="15.5" letter-spacing="0.4" fill="#F5EDE3">01 BRAND · 02 WEB · 03 REAL ESTATE · 04 LABS</text>
+  <line x1="952" y1="428" x2="1524" y2="428" stroke="#2C2A27" stroke-width="1"/>
+  <text x="952" y="452" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#E47B4A">INTER (400–600) — SOFTENED WARM SAND (#C9C0B5) ANTI-HALATION</text>
+  <text x="952" y="476" class="f-body" font-size="12.5" fill="#C9C0B5">16.01:1 primary ivory contrast; 10.34:1 secondary warm sand contrast.</text>
+
+  <!-- Evaluation Trade-offs Card -->
+  <text x="924" y="532" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#A39B91">04 / STRATEGIC STRENGTHS &amp; KEY TRADE-OFFS</text>
+  <rect x="924" y="546" width="628" height="288" rx="10" fill="#141311" stroke="#2C2A27" stroke-width="1"/>
+  <text x="952" y="580" class="f-heading" font-size="10" letter-spacing="1.5" fill="#5CC489">ADVANTAGES</text>
+  <text x="952" y="606" class="f-body" font-size="11.5" fill="#F5EDE3">• Highest visual continuity with Bending Waters Africa's legacy dark website.</text>
+  <text x="952" y="628" class="f-body" font-size="11.5" fill="#F5EDE3">• High twilight drama suited to luxury evening property &amp; creative media.</text>
+  <text x="952" y="650" class="f-body" font-size="11.5" fill="#F5EDE3">• Luminous terracotta &amp; ivory display typography feel immediately bold.</text>
+
+  <line x1="952" y1="674" x2="1524" y2="674" stroke="#2C2A27" stroke-width="1"/>
+  <text x="952" y="704" class="f-heading" font-size="10" letter-spacing="1.5" fill="#F27970">DISADVANTAGES &amp; CONSTRAINTS</text>
+  <text x="952" y="730" class="f-body" font-size="11.5" fill="#C9C0B5">• Higher reading fatigue on 1,500+ word SEO pages (/real-estate-marketing) &amp; Lagos sun glare.</text>
+  <text x="952" y="752" class="f-body" font-size="11.5" fill="#C9C0B5">• Demands bespoke studio matting for bright white-background client web screenshots.</text>
+  <text x="952" y="774" class="f-body" font-size="11.5" fill="#C9C0B5">• Requires noticeable dark-to-light theme shift whenever visitors enter /blog/[slug].</text>
+  <text x="952" y="808" class="f-heading" font-size="9.5" letter-spacing="1.2" fill="#E47B4A">HYBRID NOTE: Concept 01 can borrow this Dark Hero opening cleanly if preferred.</text>
+
+  <!-- Bottom Governance Disclaimer -->
+  <line x1="48" y1="856" x2="1552" y2="856" stroke="#2C2A27" stroke-width="1"/>
+  <text x="48" y="878" class="f-body" font-size="10" fill="#A39B91">*Colours marked with asterisk observed on live website; proposed alternative concept board — not final production UI or verified client photography.</text>
+  <text x="1552" y="878" text-anchor="end" class="f-heading" font-size="10" letter-spacing="1.4" fill="#F5EDE3">SCORE: 64.1 / 75  ·  ALTERNATIVE A</text>
+</svg>
