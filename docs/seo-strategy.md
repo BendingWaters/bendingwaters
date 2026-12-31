@@ -2,7 +2,11 @@
 
 ## 1. Strategic Context
 
-Organic search visibility is a foundational business requirement for the redesign. The existing website reportedly faces blog ranking and discoverability challenges alongside insufficient search performance tracking. Every architectural, routing, and content decision must prioritise crawlability, search intent alignment, and measurable organic growth.
+Organic search visibility is a foundational business requirement for the redesign. The Phase 04 SEO audit (`2026-12-29`, documented in `docs/seo/`) confirmed concrete technical root causes behind the existing website's discoverability challenges: missing `/robots.txt` (`404`) and `/sitemap.xml` (`404`), `0/32` meta descriptions/canonicals/JSON-LD, `20/32` duplicate page titles, `22` broken internal `404` URLs, a temporary `307` apex→`www` redirect, uncached dynamic SSR on blog posts, invisible `opacity-0` client-only blog pagination beyond 13 posts, and zero existing real estate marketing content. Every architectural, routing, and content decision must prioritise crawlability, search intent alignment, and measurable organic growth.
+
+See `docs/seo/seo-audit-summary.md` and the full `docs/seo/` suite for technical findings, keyword research (`keyword-research.csv`), competitor intelligence (`competitor-analysis.md`), `/real-estate-marketing` pillar brief (`real-estate-pillar-strategy.md`), content clusters (`content-cluster-strategy.md`), internal linking (`internal-linking-strategy.md`), migration plan (`seo-migration-plan.csv`), Next.js SEO architecture (`nextjs-seo-architecture.md`), CMS requirements (`blog-cms-seo-requirements.md`), and data access blockers (`data-access-requirements.md`).
+
+**Phase 07 Approved SEO & URL Architecture (`2026-12-30`)**: Governed by `docs/architecture/approved-architecture.md`—locks retaining `/blog` (UI label `Insights`) and preserving verified `/work/*` & `/blog/*` URL equity, enforcing a `≥ 3` published-article indexing gate on `/blog/category/[slug]`, replacing `opacity-0` `Load More` with crawlable `/blog/page/[page]`, maintaining strict intent separation across `/real-estate-marketing`, `/services/*`, `/ai`, and `/smb|/startups|/enterprise`, and excluding thin doorway/tag pages. High-risk redirects, canonical host selection, `/blog/undefined` investigation, and full Sanity/GSC verification remain gated in `docs/project-decisions.md` (`DEC-015`–`DEC-019`). Consult `docs/architecture/sitemap.md`, `docs/architecture/page-seo-mapping.csv`, `docs/architecture/internal-linking-map.csv`, `docs/architecture/url-migration-mapping.csv`, and `docs/architecture/real-estate-content-architecture.md`.
 
 ## 2. Technical SEO Requirements
 
@@ -58,13 +62,14 @@ These terms are **preliminary starting points only** — not validated search vo
 
 ## 6. Keyword Research & Page Mapping Requirements
 
-Before building `/real-estate-marketing` or major SEO landing/blog clusters:
-1. Conduct proper keyword research for Nigerian and broader African search markets.
-2. Analyse search intent (commercial, transactional, informational) for each candidate keyword.
-3. Audit competing websites and SERP formats.
-4. Identify content gaps and differentiation opportunities grounded in Bending Waters Africa's real strengths.
-5. Produce an approved **keyword-to-page mapping** that assigns a single primary intent per URL to prevent cannibalisation.
-6. Never fabricate search volumes, keyword difficulty scores, or current ranking positions.
+Phase 04 completed live SERP intent analysis, 10-competitor benchmarking, preliminary website-wide keyword mapping (`docs/seo/keyword-page-mapping.csv`), and a 6-cluster real estate content plan (`docs/seo/content-cluster-strategy.md`). **Quantitative search volume, keyword difficulty, and CPC metrics remain unavailable** pending authenticated Google Keyword Planner / Ahrefs / Semrush / GSC exports (`docs/seo/data-access-requirements.md`).
+
+Before finalising `/real-estate-marketing` copy or major SEO landing/blog clusters:
+1. Validate quantitative demand once Keyword Planner / Ahrefs / GSC exports are supplied.
+2. Maintain strict search-intent separation (commercial agency intent on `/real-estate-marketing` vs. informational guides on `/blog/*`) to prevent keyword cannibalisation.
+3. Disambiguate Bending Waters Africa explicitly as a B2B marketing & growth partner for property developers/real estate firms (not a land-selling brokerage network).
+4. Avoid thin doorway location pages (e.g., Abuja) unless verified local operations and distinctive content exist.
+5. Never fabricate search volumes, keyword difficulty scores, or current ranking positions.
 
 ## 7. URL Migration Requirements
 

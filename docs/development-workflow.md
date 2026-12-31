@@ -23,6 +23,7 @@ Standard verification checklist (apply all checks relevant to the phase):
 - **Production Build**: `npm run build` (`next build`).
 - **Development Server**: Confirm `npm run dev` compiles cleanly without warnings or runtime errors.
 - **Browser & Responsive Inspection** *(whenever UI, layout, CSS, or motion changes)*: Inspect the live page on desktop and mobile viewports, verify zero browser console errors or failed network requests, check Tailwind styling, keyboard focus, and reduced-motion behaviour.
+- **Tailwind-First Styling Review** *(whenever UI, layout, or styling changes)*: Confirm styles adhere to `docs/design-system/tailwind-styling-conventions.md` (7-step Styling Decision Hierarchy, design tokens & `@utility` reuse, minimal vanilla CSS, zero unapproved CSS files/libraries, no repeated arbitrary bracket values, and non-competing Tailwind/GSAP property boundaries).
 - **Git Diff Review**: Run `git status` and `git diff` to ensure changes are minimal, intentional, and free of unintended artifacts.
 
 If any check cannot be completed (for example, blocked tooling or missing credentials), mark it explicitly as **Not verified** and explain why.

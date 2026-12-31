@@ -5,27 +5,27 @@ description: "Apply when implementing, modifying, or reviewing animations, motio
 
 # GSAP & Motion Implementation Rules
 
-Apply these rules alongside `docs/motion-guidelines.md` for all animation and interactive motion work.
+Apply these rules alongside `docs/motion-guidelines.md` and `docs/motion-system/` for all animation and interactive motion work.
 
-## Approved Motion Stack
+## Approved & Implemented Motion Stack (`lib/motion/`)
 
-- Use `gsap` (`3.15.1`), `@gsap/react` (`2.1.2`), and `gsap/ScrollTrigger` for complex or scroll-driven motion.
-- Use `SplitText` only after confirming its licensing and availability in the installed package.
-- Use lightweight native CSS transitions for simple UI micro-interactions (hover, focus, subtle border/opacity changes).
-- Do not introduce competing animation libraries or third-party smooth-scrolling libraries without explicit approval.
+- Use `gsap` (`3.15.1`), `@gsap/react` (`2.1.2`), and the modular client-only Phase 09 entrypoints rather than direct global plugin calls:
+  - `lib/motion/gsap.ts` (`ensureGsapCoreRegistered`) — core `gsap`, `useGSAP`, and `CustomEase` (`"bwEditorial"` matching CSS `--ease-editorial`).
+  - `lib/motion/scroll-trigger.ts` (`ensureScrollTriggerRegistered`, `scheduleScrollTriggerRefresh`) — `ScrollTrigger` (`ignoreMobileResize: true`).
+  - `lib/motion/split-text.ts` (`ensureSplitTextRegistered`) — GSAP `3.15.1` `SplitText` (`aria: "auto"`, `deepSlice: true`, `autoSplit: true`, reverting on `once: true` completion).
+- Consume centralised tokens from `lib/motion/{tokens,easings,presets,types}.ts` and reuse existing hooks (`hooks/motion/*`) and wrappers (`components/motion/*`, keeping `StaggerItem` as a pure Server Component).
+- **Tailwind vs. GSAP Boundary (`docs/design-system/tailwind-styling-conventions.md`)**: Use Tailwind utilities and lightweight CSS transitions (`duration-fast`, `duration-base`, `ease-editorial`, `motion-reduce:`) for static presentation, layout, responsive behaviour, and Level 1 micro-interactions; reserve GSAP for timelines, ScrollTrigger sequences, `SplitText`, image masking, parallax, and signature choreography. Do not recreate complex GSAP timelines with handwritten CSS `@keyframes`, and never put competing Tailwind `transition-transform` / `transition-opacity` / `transition-all` classes on elements actively animated by GSAP without explicit coordination. Do not introduce competing animation or smooth-scrolling libraries.
 
-## React Lifecycle & Scoping
+## React 19 Lifecycle & Scoping
 
-- Author GSAP code exclusively inside `"use client"` leaf components (prefer `components/motion/` for reusable motion wrappers).
-- Register GSAP plugins (`gsap.registerPlugin(ScrollTrigger)`) only in client-side contexts.
-- Manage animations with `useGSAP(() => { ... }, { scope: containerRef })` so selectors stay scoped and tweens/ScrollTriggers revert cleanly on unmount and navigation.
-- Wrap event-driven GSAP calls (clicks, hover timelines, menu toggles) with `contextSafe()` from `useGSAP()`.
-- Avoid creating unnecessary global animation stores or premature global motion abstractions.
+- Author GSAP code exclusively inside `"use client"` leaf components/hooks (`components/motion/`, `hooks/motion/`). Global navigation (`hooks/motion/use-navigation-motion.ts`) uses strictly lean core `lib/motion/gsap.ts` (`gsap` + `CustomEase`), keeping `ScrollTrigger` and `SplitText` 100% excluded from global layout and zero-motion routes (such as `/blog/[slug]` and legal pages).
+- Manage animations with `useGSAP(() => { ... }, { scope: containerRef, dependencies: [...], revertOnUpdate: true })`; never call `ScrollTrigger.killAll()` during individual component cleanup.
+- Invoke `contextSafe(() => { ... })()` inside event handlers (never passing ref-reading callbacks to `contextSafe` during render, keeping React 19 `react-hooks/refs` clean).
+- Avoid creating global animation stores or mutating `gsap.defaults()` globally.
 
 ## Accessibility, Responsiveness & Performance
 
-- Wrap motion setups in `gsap.matchMedia()` to handle responsive breakpoints and honour `(prefers-reduced-motion: no-preference)`.
-- Ensure all essential headlines, text, links, and media remain fully visible and accessible when reduced motion is active or JavaScript is unavailable—never leave SSR content permanently hidden at `opacity: 0`.
-- Prefer compositor-friendly `transform` (`x`, `y`, `scale`, `rotation`) and `opacity`; avoid animating layout-triggering properties (`width`, `height`, `top`, `left`, `margin`, `padding`).
-- Avoid excessive scroll pinning, layout shifts (CLS), or heavy entrance timelines that delay Largest Contentful Paint (LCP).
-- Every animation must clarify visual hierarchy, narrative flow, or usability—never animate gratuitously.
+- Follow the approved WAAW Design motion personality and signature direction (`docs/creative-direction/approved-creative-direction.md`, `docs/motion-system/`).
+- Wrap responsive/reduced-motion setups in `gsap.matchMedia()` and **always include `allowMotion: "(prefers-reduced-motion: no-preference)"`** in conditions maps so desktop viewports match while reduced motion reverts automatically.
+- Animate `opacity` and `transform` (never `visibility: hidden` / `autoAlpha: 0` on public scroll-revealed content) so off-screen copy, headings, and links remain reachable via keyboard `Tab`, screen readers, and `Ctrl+F` (`autoAlpha: 0` is strictly for closed modal/drawer overlays).
+- Never hide SSR `<h1>` / LCP media behind entrance delays or preloaders; never pin on mobile (`< 1024px`); avoid `filter: blur`, layout-triggering properties, permanent `will-change`, and per-frame `getBoundingClientRect()` inside `pointermove`.

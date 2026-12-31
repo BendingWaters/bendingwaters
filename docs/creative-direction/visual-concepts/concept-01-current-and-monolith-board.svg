@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Concept 01 Visual Board — Current &amp; Monolith (Recommended) — Bending Waters Africa</title>
+  <desc id="desc">Illustrative conceptual art direction board for Concept 01 Current and Monolith showing colour palette, Belleza Montserrat Inter typography hierarchy, architectural layout wireframe, framed dark obsidian monolith inset panel, Atlantic slate real estate band, and compounding flywheel schematic.</desc>
+  <defs>
+    <style>
+      .f-display { font-family: 'Belleza', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 400; }
+      .f-heading { font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+      .f-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 400; }
+      .f-body-med { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Primary Board Canvas: Alabaster Paper #F7F4EE -->
+  <rect width="1600" height="900" fill="#F7F4EE"/>
+
+  <!-- Top Header Metadata Strip -->
+  <line x1="48" y1="68" x2="1552" y2="68" stroke="#DDD6CA" stroke-width="1"/>
+  <rect x="48" y="67" width="36" height="2" fill="#C85C2A"/>
+  <text x="48" y="44" class="f-heading" font-size="11" letter-spacing="2.2" fill="#A84418">CONCEPT 01 · RECOMMENDED  —  CURRENT &amp; MONOLITH (EDITORIAL ARCHITECTURAL MONOGRAPH)</text>
+  <text x="1552" y="44" text-anchor="end" class="f-heading" font-size="11" letter-spacing="1.8" fill="#635E58">BENDING WATERS AFRICA · PHASE 06 ILLUSTRATIVE CONCEPT BOARD</text>
+
+  <!-- LEFT HALF: DESKTOP HOMEPAGE + FRAMED MONOLITH WIREFRAME PREVIEW -->
+  <text x="48" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">01 / HERO &amp; FRAMED MONOLITH COMPOSITION (ALABASTER + DEEP MONOLITH + ATLANTIC SLATE)</text>
+
+  <!-- Browser Frame Container -->
+  <rect x="48" y="116" width="840" height="718" rx="12" fill="#F7F4EE" stroke="#DDD6CA" stroke-width="1.25"/>
+  <!-- Browser Header Chrome -->
+  <line x1="48" y1="154" x2="888" y2="154" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="72" y="139" class="f-heading" font-size="11" letter-spacing="1.6" fill="#0E0D0C">BENDING WATERS</text>
+  <text x="345" y="139" class="f-body-med" font-size="10" fill="#4A4641">Services</text>
+  <text x="408" y="139" class="f-body-med" font-size="10" fill="#4A4641">Ecosystem</text>
+  <text x="482" y="139" class="f-body-med" font-size="10" fill="#4A4641">Work</text>
+  <text x="530" y="139" class="f-body-med" font-size="10" fill="#4A4641">Real Estate</text>
+  <text x="610" y="139" class="f-body-med" font-size="10" fill="#4A4641">Insights</text>
+  <rect x="760" y="125" width="104" height="22" rx="11" fill="#0E0D0C"/>
+  <text x="812" y="139" text-anchor="middle" class="f-body-med" font-size="9.5" fill="#FFFFFF">Let's Talk</text>
+
+  <!-- Hero Concept A: Asymmetric 7:5 Split -->
+  <text x="76" y="192" class="f-heading" font-size="9.5" letter-spacing="2" fill="#A84418">LAGOS · AFRICA  —  STRATEGIC GROWTH INFRASTRUCTURE</text>
+  <text x="76" y="232" class="f-display" font-size="38" letter-spacing="-0.8" fill="#0E0D0C">We build strategic growth</text>
+  <text x="76" y="272" class="f-display" font-size="38" letter-spacing="-0.8" fill="#0E0D0C">infrastructure for real</text>
+  <text x="76" y="312" class="f-display" font-size="38" letter-spacing="-0.8" fill="#0E0D0C">business outcomes.</text>
+  <text x="76" y="344" class="f-body" font-size="12" fill="#4A4641">Five integrated units helping resilient African founders,</text>
+  <text x="76" y="362" class="f-body" font-size="12" fill="#4A4641">property developers, and institutions compound revenue.</text>
+  <!-- Hero CTAs -->
+  <rect x="76" y="380" width="168" height="32" rx="16" fill="#0E0D0C"/>
+  <text x="160" y="400" text-anchor="middle" class="f-body-med" font-size="10.5" fill="#FFFFFF">Book a Consultation</text>
+  <text x="262" y="400" class="f-body-med" font-size="10.5" fill="#A84418">Explore Selected Work →</text>
+  <line x1="262" y1="404" x2="386" y2="404" stroke="#A84418" stroke-width="1"/>
+
+  <!-- Hero Right Architectural Plate Silhouette -->
+  <rect x="556" y="176" width="304" height="240" rx="6" fill="#EFEAE1" stroke="#DDD6CA" stroke-width="1"/>
+  <!-- Abstract Sunlit Architectural Geometry (Illustrative Mood Only) -->
+  <rect x="576" y="196" width="130" height="200" fill="#DCD4C7"/>
+  <polygon points="576,196 706,196 706,278 576,330" fill="#C9BEB0"/>
+  <rect x="720" y="220" width="120" height="176" fill="#0A1F2E"/>
+  <rect x="738" y="242" width="38" height="154" fill="#163A52"/>
+  <rect x="786" y="242" width="38" height="154" fill="#C85C2A" opacity="0.82"/>
+  <line x1="576" y1="396" x2="840" y2="396" stroke="#0E0D0C" stroke-width="1.5"/>
+  <text x="576" y="409" class="f-heading" font-size="8" letter-spacing="1.4" fill="#635E58">ARCHITECTURAL PLATE · ILLUSTRATIVE MOOD ONLY</text>
+
+  <!-- Framed Deep Monolith Inset Panel (#141311) -->
+  <rect x="64" y="440" width="808" height="244" rx="14" fill="#141311"/>
+  <text x="92" y="472" class="f-heading" font-size="9.5" letter-spacing="2" fill="#E47B4A">02 / SIGNATURE EXPERIENCE — THE COMPOUNDING FLYWHEEL CURRENT</text>
+  <text x="92" y="504" class="f-display" font-size="26" fill="#F5EDE3">Five units. One growth operating system.</text>
+
+  <!-- Minimalist Hairline Flywheel SVG Schematic -->
+  <g transform="translate(202, 588)">
+    <circle cx="0" cy="0" r="62" fill="none" stroke="#2C2A27" stroke-width="1.5"/>
+    <path d="M 0,-62 A 62,62 0 0,1 59,-19" fill="none" stroke="#E47B4A" stroke-width="2"/>
+    <circle cx="0" cy="-62" r="4.5" fill="#E47B4A"/>
+    <circle cx="59" cy="-19" r="3.5" fill="#F5EDE3"/>
+    <circle cx="36" cy="50" r="3.5" fill="#A39B91"/>
+    <circle cx="-36" cy="50" r="3.5" fill="#A39B91"/>
+    <circle cx="-59" cy="-19" r="3.5" fill="#A39B91"/>
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#2C2A27" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="0" y="3" text-anchor="middle" class="f-heading" font-size="8" letter-spacing="1.4" fill="#F5EDE3">FLYWHEEL</text>
+  </g>
+
+  <!-- Right 5-Unit Ledger Inside Dark Monolith -->
+  <line x1="340" y1="528" x2="844" y2="528" stroke="#E47B4A" stroke-width="1.25"/>
+  <text x="340" y="548" class="f-heading" font-size="9.5" fill="#E47B4A">01</text>
+  <text x="372" y="549" class="f-display" font-size="16" fill="#F5EDE3">BW Marketing Collective</text>
+  <text x="610" y="548" class="f-body" font-size="10" fill="#C9C0B5">Brand, web, SEO &amp; growth execution →</text>
+
+  <line x1="340" y1="560" x2="844" y2="560" stroke="#2C2A27" stroke-width="1"/>
+  <text x="340" y="578" class="f-heading" font-size="9.5" fill="#A39B91">02</text>
+  <text x="372" y="579" class="f-display" font-size="15" fill="#C9C0B5">BW Media</text>
+  <text x="610" y="578" class="f-body" font-size="10" fill="#A39B91">Owned channels &amp; audience storytelling</text>
+
+  <line x1="340" y1="590" x2="844" y2="590" stroke="#2C2A27" stroke-width="1"/>
+  <text x="340" y="608" class="f-heading" font-size="9.5" fill="#A39B91">03</text>
+  <text x="372" y="609" class="f-display" font-size="15" fill="#C9C0B5">BW Labs</text>
+  <text x="610" y="608" class="f-body" font-size="10" fill="#A39B91">AI audience profiling &amp; data systems</text>
+
+  <line x1="340" y1="620" x2="844" y2="620" stroke="#2C2A27" stroke-width="1"/>
+  <text x="340" y="638" class="f-heading" font-size="9.5" fill="#A39B91">04</text>
+  <text x="372" y="639" class="f-display" font-size="15" fill="#C9C0B5">BW Academy</text>
+  <text x="610" y="638" class="f-body" font-size="10" fill="#A39B91">Training, certifications &amp; community</text>
+
+  <line x1="340" y1="650" x2="844" y2="650" stroke="#2C2A27" stroke-width="1"/>
+  <text x="340" y="668" class="f-heading" font-size="9.5" fill="#A39B91">05</text>
+  <text x="372" y="669" class="f-display" font-size="15" fill="#C9C0B5">BW Ventures</text>
+  <text x="610" y="668" class="f-body" font-size="10" fill="#A39B91">Minority backing for resilient zebras</text>
+
+  <!-- Atlantic Slate Real Estate Spotlight Strip Inside Frame -->
+  <rect x="64" y="700" width="808" height="118" rx="12" fill="#0A1F2E"/>
+  <text x="92" y="730" class="f-heading" font-size="9.5" letter-spacing="2" fill="#E47B4A">STRATEGIC VERTICAL  ·  /REAL-ESTATE-MARKETING</text>
+  <text x="92" y="764" class="f-display" font-size="25" fill="#F5EDE3">Real Estate Marketing Agency in Nigeria Built for Qualified Demand.</text>
+  <text x="92" y="790" class="f-body" font-size="11" fill="#C9C0B5">B2B luxury estate branding, conversion Next.js websites, diaspora paid media &amp; SEO/AEO.</text>
+  <rect x="676" y="746" width="168" height="34" rx="17" fill="#E47B4A"/>
+  <text x="760" y="767" text-anchor="middle" class="f-body-med" font-size="10.5" fill="#0E0D0C">Explore Real Estate →</text>
+
+  <!-- RIGHT HALF: COLOUR SYSTEM, TYPOGRAPHY SPECIMEN, MOTION & MOBILE -->
+  <!-- Panel 1: Colour Strategy Swatches (WCAG Verified) -->
+  <text x="924" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">02 / VERIFIED &amp; PROPOSED COLOUR SYSTEM (WCAG 2.2 AA CALIBRATED)</text>
+
+  <!-- 6 Swatch Cards -->
+  <rect x="924" y="116" width="98" height="106" rx="8" fill="#F7F4EE" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="934" y="190" class="f-heading" font-size="9" fill="#0E0D0C">Alabaster</text>
+  <text x="934" y="206" class="f-body" font-size="8.5" fill="#635E58">#F7F4EE</text>
+
+  <rect x="1032" y="116" width="98" height="106" rx="8" fill="#EFEAE1" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="1042" y="190" class="f-heading" font-size="9" fill="#0E0D0C">Limestone</text>
+  <text x="1042" y="206" class="f-body" font-size="8.5" fill="#635E58">#EFEAE1</text>
+
+  <rect x="1140" y="116" width="98" height="106" rx="8" fill="#141311"/>
+  <text x="1150" y="190" class="f-heading" font-size="9" fill="#F5EDE3">Monolith</text>
+  <text x="1150" y="206" class="f-body" font-size="8.5" fill="#A39B91">#141311</text>
+
+  <rect x="1248" y="116" width="98" height="106" rx="8" fill="#0A1F2E"/>
+  <text x="1258" y="190" class="f-heading" font-size="9" fill="#F5EDE3">Atlantic</text>
+  <text x="1258" y="206" class="f-body" font-size="8.5" fill="#A39B91">#0A1F2E*</text>
+
+  <rect x="1356" y="116" width="93" height="106" rx="8" fill="#C85C2A"/>
+  <text x="1366" y="190" class="f-heading" font-size="9" fill="#FFFFFF">Heritage</text>
+  <text x="1366" y="206" class="f-body" font-size="8.5" fill="#F5EDE3">#C85C2A*</text>
+
+  <rect x="1459" y="116" width="93" height="50" rx="6" fill="#A84418"/>
+  <text x="1468" y="140" class="f-heading" font-size="8.5" fill="#FFFFFF">Kiln AA</text>
+  <text x="1468" y="154" class="f-body" font-size="8" fill="#F5EDE3">#A84418</text>
+  <rect x="1459" y="172" width="93" height="50" rx="6" fill="#E47B4A"/>
+  <text x="1468" y="196" class="f-heading" font-size="8.5" fill="#0E0D0C">Amber AA</text>
+  <text x="1468" y="210" class="f-body" font-size="8" fill="#0E0D0C">#E47B4A</text>
+
+  <!-- Panel 2: Typography Art Direction Specimen -->
+  <text x="924" y="258" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">03 / APPROVED THREE-VOICE TYPOGRAPHY SPECIMEN</text>
+  <rect x="924" y="272" width="628" height="226" rx="10" fill="#EFEAE1" stroke="#DDD6CA" stroke-width="1"/>
+
+  <text x="952" y="302" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#A84418">BELLEZA (400 ONLY · ZERO FAUX BOLD) — DISPLAY &amp; HEADLINES</text>
+  <text x="952" y="346" class="f-display" font-size="34" fill="#0E0D0C">Raising zebras, not unicorns.</text>
+  <line x1="952" y1="364" x2="1524" y2="364" stroke="#DDD6CA" stroke-width="1"/>
+
+  <text x="952" y="388" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#A84418">MONTSERRAT (500–700) — KICKERS, INDICES &amp; STRUCTURAL EMPHASIS</text>
+  <text x="952" y="414" class="f-heading" font-size="16" letter-spacing="0.4" fill="#0E0D0C">01 THE FOUNDATION  ·  02 THE PROCESS  ·  03 THE FLIGHT</text>
+  <line x1="952" y1="428" x2="1524" y2="428" stroke="#DDD6CA" stroke-width="1"/>
+
+  <text x="952" y="452" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#A84418">INTER (400–600) — LONG-FORM BLOG PROSE (65–70CH) &amp; UI CLARITY</text>
+  <text x="952" y="476" class="f-body" font-size="12.5" fill="#4A4641">Bending what's possible, without breaking what matters. Calm 17px–18px legibility.</text>
+
+  <!-- Panel 3: Motion Grammar + Mobile Sheet Silhouette -->
+  <text x="924" y="532" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">04 / MOTION PERSONALITY &amp; MOBILE EDITORIAL SHEET</text>
+
+  <!-- Motion Card -->
+  <rect x="924" y="546" width="380" height="288" rx="10" fill="#F7F4EE" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="948" y="576" class="f-heading" font-size="10" letter-spacing="1.6" fill="#0E0D0C">THE CONTROLLED CURRENT</text>
+  <text x="948" y="596" class="f-body" font-size="11" fill="#635E58">Decelerating editorial settle (power3.out)</text>
+  <!-- Easing Curve Schematic -->
+  <line x1="948" y1="686" x2="1276" y2="686" stroke="#DDD6CA" stroke-width="1"/>
+  <line x1="948" y1="616" x2="948" y2="686" stroke="#DDD6CA" stroke-width="1"/>
+  <path d="M 948,686 C 986,624 1080,618 1276,618" fill="none" stroke="#C85C2A" stroke-width="2.2"/>
+  <circle cx="948" cy="686" r="3.5" fill="#0E0D0C"/>
+  <circle cx="1276" cy="618" r="3.5" fill="#C85C2A"/>
+
+  <text x="948" y="718" class="f-heading" font-size="9.5" fill="#A84418">L1 FUNCTIONAL</text>
+  <text x="1050" y="718" class="f-body" font-size="10.5" fill="#4A4641">CSS transitions · grid-rows FAQ · nav polarity</text>
+  <text x="948" y="744" class="f-heading" font-size="9.5" fill="#A84418">L2 EDITORIAL</text>
+  <text x="1050" y="744" class="f-body" font-size="10.5" fill="#4A4641">clip-path curtain unveils · SVG path draws</text>
+  <text x="948" y="770" class="f-heading" font-size="9.5" fill="#A84418">L3 SIGNATURE</text>
+  <text x="1050" y="770" class="f-body" font-size="10.5" fill="#4A4641">Compounding Flywheel Current (ecosystem)</text>
+  <line x1="948" y1="790" x2="1276" y2="790" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="948" y="812" class="f-body" font-size="10" fill="#635E58">Zero scroll-hijacking · Zero SSR opacity:0 · Reduced-motion safe</text>
+
+  <!-- Mobile Numbered Sheet Preview -->
+  <rect x="1324" y="546" width="228" height="288" rx="18" fill="#141311"/>
+  <text x="1346" y="576" class="f-heading" font-size="9" letter-spacing="1.5" fill="#F5EDE3">BENDING WATERS</text>
+  <text x="1530" y="576" text-anchor="end" class="f-body" font-size="9" fill="#A39B91">Close</text>
+  <line x1="1346" y1="588" x2="1530" y2="588" stroke="#2C2A27" stroke-width="1"/>
+  <text x="1346" y="614" class="f-heading" font-size="9" fill="#E47B4A">01</text><text x="1374" y="616" class="f-display" font-size="16" fill="#F5EDE3">Home</text>
+  <text x="1346" y="644" class="f-heading" font-size="9" fill="#E47B4A">02</text><text x="1374" y="646" class="f-display" font-size="16" fill="#F5EDE3">Services &amp; Real Estate</text>
+  <text x="1346" y="674" class="f-heading" font-size="9" fill="#E47B4A">03</text><text x="1374" y="676" class="f-display" font-size="16" fill="#F5EDE3">Ecosystem (5 Units)</text>
+  <text x="1346" y="704" class="f-heading" font-size="9" fill="#E47B4A">04</text><text x="1374" y="706" class="f-display" font-size="16" fill="#F5EDE3">Selected Work</text>
+  <text x="1346" y="734" class="f-heading" font-size="9" fill="#E47B4A">05</text><text x="1374" y="736" class="f-display" font-size="16" fill="#F5EDE3">Insights &amp; About</text>
+  <line x1="1346" y1="762" x2="1530" y2="762" stroke="#2C2A27" stroke-width="1"/>
+  <rect x="1346" y="776" width="184" height="28" rx="14" fill="#F5EDE3"/>
+  <text x="1438" y="794" text-anchor="middle" class="f-body-med" font-size="9.5" fill="#0E0D0C">Book a Consultation</text>
+  <text x="1438" y="820" text-anchor="middle" class="f-body" font-size="8.5" fill="#C9C0B5">outreach@bendingwaters.africa · WhatsApp</text>
+
+  <!-- Bottom Governance Disclaimer -->
+  <line x1="48" y1="856" x2="1552" y2="856" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="48" y="878" class="f-body" font-size="10" fill="#635E58">*Colours marked with asterisk observed on live website; all proposed palette &amp; concept decisions require explicit project owner approval. Illustrative conceptual board — not final production UI.</text>
+  <text x="1552" y="878" text-anchor="end" class="f-heading" font-size="10" letter-spacing="1.4" fill="#0E0D0C">SCORE: 73.2 / 75  ·  RECOMMENDED</text>
+</svg>

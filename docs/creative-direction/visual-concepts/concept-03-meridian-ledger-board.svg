@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Concept 03 Visual Board — Meridian Ledger (Monochrome Precision &amp; Editorial Craft) — Bending Waters Africa</title>
+  <desc id="desc">Illustrative conceptual art direction board for Concept 03 Meridian Ledger showing crisp gallery off-white canvas, exposed 1px architectural ledger grid, stark obsidian ink, surgical terracotta focal indicator, institutional capability table, and high-restraint typography.</desc>
+  <defs>
+    <style>
+      .f-display { font-family: 'Belleza', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 400; }
+      .f-heading { font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+      .f-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 400; }
+      .f-body-med { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Primary Board Canvas: Gallery Off-White #FAF9F6 -->
+  <rect width="1600" height="900" fill="#FAF9F6"/>
+
+  <!-- Top Header Metadata Strip -->
+  <line x1="48" y1="68" x2="1552" y2="68" stroke="#D8D5CE" stroke-width="1"/>
+  <rect x="48" y="65" width="8" height="8" fill="#C85C2A"/>
+  <text x="66" y="44" class="f-heading" font-size="11" letter-spacing="2.2" fill="#0A0907">CONCEPT 03 · CORPORATE RESTRAINT  —  MERIDIAN LEDGER (MONOCHROME PRECISION &amp; EDITORIAL CRAFT)</text>
+  <text x="1552" y="44" text-anchor="end" class="f-heading" font-size="11" letter-spacing="1.8" fill="#635E58">BENDING WATERS AFRICA · PHASE 06 ILLUSTRATIVE CONCEPT BOARD</text>
+
+  <!-- LEFT HALF: EXPOSED ARCHITECTURAL LEDGER GRID -->
+  <text x="48" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">01 / EXPOSED 1PX ARCHITECTURAL LEDGER GRID &amp; INSTITUTIONAL ECOSYSTEM</text>
+
+  <rect x="48" y="116" width="840" height="718" rx="4" fill="#FAF9F6" stroke="#0A0907" stroke-width="1"/>
+  <!-- Crisp Hairline Grid Nav -->
+  <line x1="48" y1="154" x2="888" y2="154" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="72" y="139" class="f-heading" font-size="11" letter-spacing="2" fill="#0A0907">BENDING WATERS</text>
+  <text x="345" y="139" class="f-body-med" font-size="10" fill="#0A0907">Capabilities</text>
+  <text x="424" y="139" class="f-body-med" font-size="10" fill="#4A4641">Ecosystem</text>
+  <text x="498" y="139" class="f-body-med" font-size="10" fill="#4A4641">Work</text>
+  <text x="546" y="139" class="f-body-med" font-size="10" fill="#4A4641">Real Estate</text>
+  <text x="624" y="139" class="f-body-med" font-size="10" fill="#4A4641">Insights</text>
+  <rect x="758" y="124" width="106" height="24" rx="2" fill="#0A0907"/>
+  <text x="811" y="140" text-anchor="middle" class="f-heading" font-size="9" letter-spacing="1" fill="#FAF9F6">CONSULTATION</text>
+
+  <!-- Vertical Architectural Grid Rails -->
+  <line x1="308" y1="154" x2="308" y2="480" stroke="#E4E1DA" stroke-width="1"/>
+  <line x1="48" y1="480" x2="888" y2="480" stroke="#D8D5CE" stroke-width="1"/>
+
+  <!-- Left Rail Metadata -->
+  <rect x="72" y="182" width="6" height="6" fill="#C85C2A"/>
+  <text x="86" y="189" class="f-heading" font-size="9.5" letter-spacing="1.6" fill="#0A0907">LAGOS · AFRICA</text>
+  <text x="72" y="218" class="f-body" font-size="11" fill="#4A4641">Growth Infrastructure</text>
+  <text x="72" y="236" class="f-body" font-size="11" fill="#4A4641">Five Integrated Units</text>
+  <text x="72" y="254" class="f-body" font-size="11" fill="#4A4641">Real Estate &amp; Enterprise</text>
+
+  <line x1="72" y1="362" x2="284" y2="362" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="72" y="388" class="f-heading" font-size="9" letter-spacing="1.4" fill="#635E58">SURGICAL ACCENT RULE</text>
+  <text x="72" y="408" class="f-body" font-size="10.5" fill="#4A4641">Terracotta capped at &lt;3% area</text>
+  <text x="72" y="426" class="f-body" font-size="10.5" fill="#4A4641">strictly for active datum points.</text>
+
+  <!-- Right Main Editorial Ledger Hero -->
+  <text x="336" y="218" class="f-display" font-size="42" letter-spacing="-0.8" fill="#0A0907">Strategic growth</text>
+  <text x="336" y="262" class="f-display" font-size="42" letter-spacing="-0.8" fill="#0A0907">infrastructure for</text>
+  <text x="336" y="306" class="f-display" font-size="42" letter-spacing="-0.8" fill="#0A0907">real business outcomes.</text>
+  <text x="336" y="344" class="f-body" font-size="12.5" fill="#4A4641">Institutional clarity modelled on Bending Spoons' multi-unit discipline,</text>
+  <text x="336" y="364" class="f-body" font-size="12.5" fill="#4A4641">composed on WAAW Design's asymmetric editorial architecture.</text>
+  <rect x="336" y="394" width="176" height="34" rx="2" fill="#0A0907"/>
+  <text x="424" y="415" text-anchor="middle" class="f-body-med" font-size="10.5" fill="#FAF9F6">Book a Consultation</text>
+  <rect x="524" y="394" width="160" height="34" rx="2" fill="none" stroke="#0A0907" stroke-width="1"/>
+  <text x="604" y="415" text-anchor="middle" class="f-body-med" font-size="10.5" fill="#0A0907">View Case Studies</text>
+
+  <!-- Dark Architectural Graphite Capability Matrix (Bending Spoons Parity) -->
+  <rect x="48" y="480" width="840" height="354" fill="#141311"/>
+  <text x="76" y="518" class="f-heading" font-size="9.5" letter-spacing="2" fill="#A39B91">02 / INSTITUTIONAL CAPABILITY &amp; ECOSYSTEM LEDGER (DARK GRAPHITE)</text>
+  <line x1="76" y1="538" x2="860" y2="538" stroke="#2C2A27" stroke-width="1"/>
+
+  <!-- 3-Column Sharp Architectural Table -->
+  <line x1="336" y1="538" x2="336" y2="794" stroke="#2C2A27" stroke-width="1"/>
+  <line x1="600" y1="538" x2="600" y2="794" stroke="#2C2A27" stroke-width="1"/>
+
+  <rect x="76" y="562" width="5" height="5" fill="#E47B4A"/>
+  <text x="90" y="568" class="f-heading" font-size="9" letter-spacing="1.4" fill="#A39B91">01 / EXECUTION</text>
+  <text x="76" y="604" class="f-display" font-size="24" fill="#FAF9F6">BW Collective</text>
+  <text x="76" y="632" class="f-body" font-size="11" fill="#C9C0B5">Brand, web platforms, SEO,</text>
+  <text x="76" y="649" class="f-body" font-size="11" fill="#C9C0B5">and real estate growth.</text>
+
+  <text x="360" y="568" class="f-heading" font-size="9" letter-spacing="1.4" fill="#A39B91">02 / DATA &amp; AI</text>
+  <text x="360" y="604" class="f-display" font-size="24" fill="#FAF9F6">BW Labs</text>
+  <text x="360" y="632" class="f-body" font-size="11" fill="#C9C0B5">Audience profiling, automation,</text>
+  <text x="360" y="649" class="f-body" font-size="11" fill="#C9C0B5">and conversion telemetry.</text>
+
+  <text x="624" y="568" class="f-heading" font-size="9" letter-spacing="1.4" fill="#A39B91">03 / SCALE ARMS</text>
+  <text x="624" y="604" class="f-display" font-size="24" fill="#FAF9F6">Media · Ventures</text>
+  <text x="624" y="632" class="f-body" font-size="11" fill="#C9C0B5">Owned storytelling, Academy,</text>
+  <text x="624" y="649" class="f-body" font-size="11" fill="#C9C0B5">and zebra incubation.</text>
+
+  <line x1="76" y1="686" x2="860" y2="686" stroke="#2C2A27" stroke-width="1"/>
+  <text x="76" y="722" class="f-heading" font-size="9.5" letter-spacing="1.6" fill="#E47B4A">MONOCHROME CONTRAST FLOOR</text>
+  <text x="76" y="752" class="f-display" font-size="22" fill="#FAF9F6">Razor-sharp investor-grade authority — zero decorative noise.</text>
+  <text x="76" y="780" class="f-body" font-size="11" fill="#A39B91">Note: Requires strictly colour-graded bespoke photography; bare monochrome exposes mixed assets quickly.</text>
+
+  <!-- RIGHT HALF: PALETTE, SPECIMEN & EVALUATION -->
+  <text x="924" y="102" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">02 / MONOCHROME-PLUS-ONE COLOUR DISCIPLINE (88% MONOCHROME / ≤3% ACCENT)</text>
+
+  <rect x="924" y="116" width="118" height="106" rx="2" fill="#FAF9F6" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="936" y="190" class="f-heading" font-size="9" fill="#0A0907">Gallery White</text>
+  <text x="936" y="206" class="f-body" font-size="8.5" fill="#635E58">#FAF9F6</text>
+
+  <rect x="1052" y="116" width="118" height="106" rx="2" fill="#EFECE6" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="1064" y="190" class="f-heading" font-size="9" fill="#0A0907">Stone Mist</text>
+  <text x="1064" y="206" class="f-body" font-size="8.5" fill="#635E58">#EFECE6</text>
+
+  <rect x="1180" y="116" width="118" height="106" rx="2" fill="#4A4641"/>
+  <text x="1192" y="190" class="f-heading" font-size="9" fill="#FAF9F6">Graphite</text>
+  <text x="1192" y="206" class="f-body" font-size="8.5" fill="#D8D5CE">#4A4641</text>
+
+  <rect x="1308" y="116" width="118" height="106" rx="2" fill="#0A0907"/>
+  <text x="1320" y="190" class="f-heading" font-size="9" fill="#FAF9F6">Pure Obsidian</text>
+  <text x="1320" y="206" class="f-body" font-size="8.5" fill="#A39B91">#0A0907*</text>
+
+  <rect x="1436" y="116" width="116" height="106" rx="2" fill="#C85C2A"/>
+  <text x="1448" y="190" class="f-heading" font-size="9" fill="#FFFFFF">Surgical (&lt;3%)</text>
+  <text x="1448" y="206" class="f-body" font-size="8.5" fill="#F5EDE3">#C85C2A*</text>
+
+  <!-- Typography Specimen -->
+  <text x="924" y="258" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">03 / TYPOGRAPHY RATIO — HIGHER MONTSERRAT STRUCTURE + SURGICAL BELLEZA</text>
+  <rect x="924" y="272" width="628" height="226" rx="4" fill="#FAF9F6" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="952" y="302" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#0A0907">BELLEZA (400) — RESERVED FOR FLAGSHIP STATEMENTS &amp; UNIT NAMES</text>
+  <text x="952" y="346" class="f-display" font-size="34" fill="#0A0907">Architectural Restraint.</text>
+  <line x1="952" y1="364" x2="1524" y2="364" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="952" y="388" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#635E58">MONTSERRAT (600–700) — DOMINANT LEDGER &amp; METRIC HEADERS</text>
+  <text x="952" y="414" class="f-heading" font-size="16" letter-spacing="0.6" fill="#0A0907">LAGOS HQ · REAL ESTATE PILLAR · CASE MONOGRAPHS</text>
+  <line x1="952" y1="428" x2="1524" y2="428" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="952" y="452" class="f-heading" font-size="9.5" letter-spacing="1.8" fill="#635E58">INTER (400–600) — SWISS-EDITORIAL PROSE &amp; BLOG JOURNAL</text>
+  <text x="952" y="476" class="f-body" font-size="12.5" fill="#4A4641">Maximum AAA/AA contrast across editorial guides, service tables, and forms.</text>
+
+  <!-- Evaluation Trade-offs Card -->
+  <text x="924" y="532" class="f-heading" font-size="10.5" letter-spacing="1.8" fill="#635E58">04 / STRATEGIC STRENGTHS &amp; KEY TRADE-OFFS</text>
+  <rect x="924" y="546" width="628" height="288" rx="4" fill="#EFECE6" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="952" y="580" class="f-heading" font-size="10" letter-spacing="1.5" fill="#1F6B45">ADVANTAGES</text>
+  <text x="952" y="606" class="f-body" font-size="11.5" fill="#0A0907">• Peak institutional &amp; investor-grade gravitas for Enterprise and BW Ventures.</text>
+  <text x="952" y="628" class="f-body" font-size="11.5" fill="#0A0907">• Lowest engineering complexity, fastest Lighthouse performance ceiling (95+).</text>
+  <text x="952" y="650" class="f-body" font-size="11.5" fill="#0A0907">• Effortless WCAG AA/AAA readability across long-form /blog publications.</text>
+
+  <line x1="952" y1="674" x2="1524" y2="674" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="952" y="704" class="f-heading" font-size="10" letter-spacing="1.5" fill="#B3261E">DISADVANTAGES &amp; CONSTRAINTS</text>
+  <text x="952" y="730" class="f-body" font-size="11.5" fill="#4A4641">• Moves cooler and further from WAAW Design's warm, tactile creative craft.</text>
+  <text x="952" y="752" class="f-body" font-size="11.5" fill="#4A4641">• Under-utilises Bending Waters Africa's warm earthy terracotta personality.</text>
+  <text x="952" y="774" class="f-body" font-size="11.5" fill="#4A4641">• Austere monochrome immediately exposes inconsistent or unpolished photography.</text>
+
+  <!-- Bottom Governance Disclaimer -->
+  <line x1="48" y1="856" x2="1552" y2="856" stroke="#D8D5CE" stroke-width="1"/>
+  <text x="48" y="878" class="f-body" font-size="10" fill="#635E58">*Colours marked with asterisk observed on live website; proposed alternative concept board — not final production UI or verified client photography.</text>
+  <text x="1552" y="878" text-anchor="end" class="f-heading" font-size="10" letter-spacing="1.4" fill="#0A0907">SCORE: 69.1 / 75  ·  ALTERNATIVE B</text>
+</svg>

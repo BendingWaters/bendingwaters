@@ -10,45 +10,51 @@ The redesigned Bending Waters Africa website must combine executive corporate au
 
 Every layout, typographic, colour, and motion decision must serve a clear communication or usability purpose.
 
-## 2. Reference Website Principles
+## 2. Reference Website Principles & Approved Creative Direction Matrix (`2026-12-30`, Amended `2026-12-31` under `DEC-025`)
 
-The two reference websites serve as conceptual direction only. Neither is a template to clone.
+The reference websites serve as structured conceptual inspiration only—neither is a template to clone or apply indiscriminately. On `2026-12-30`, the project owner established an authoritative category-by-category assignment, amended on `2026-12-31` (`DEC-025`) to adopt a **Light-Only Monochromatic Design System** inspired primarily by WAAW Design ([docs/creative-direction/approved-creative-direction.md](creative-direction/approved-creative-direction.md)):
 
-### Primary Reference — Bending Spoons (`https://bendingspoons.com/`)
+| Design Category | Approved Reference |
+| --- | --- |
+| **Brand identity & authentic assets** | **Bending Waters Africa** *(Verified facts, official logo artwork preserved untouched; distinguished from the amended website UI palette)* |
+| **Monochromatic visual treatment, Light backgrounds, Editorial composition, Typography relationships, Whitespace, Layout philosophy, Motion personality, Signature animation, Navigation, Portfolio, Real estate marketing, Blog editorial direction** | **WAAW Design** (`https://waaw.design/`) |
+| **Photography direction, Typographic treatment, Graphic language, Hero visual composition, Corporate credibility** | **Bending Spoons** (`https://bendingspoons.com/`, adapted to the approved light-only monochromatic palette) |
+| **Business ecosystem presentation** | **Bending Spoons, adapted using WAAW Design's layout principles & light-only monochromatic palette** *(supporting recommendation)* |
 
-Draw inspiration from:
-- Authoritative corporate positioning and executive clarity.
-- Strong, disciplined typographic hierarchy.
-- Clear presentation of a multi-part business portfolio and capabilities.
-- Structured content sections with strategic storytelling flow.
-- Confident, generous use of whitespace and polished presentation.
-
-### Secondary Reference — WAAW Design (`https://waaw.design/`)
-
-Draw inspiration from:
-- Creative art direction and bespoke visual compositions.
-- Editorial layouts and expressive typography.
-- Thoughtful visual experimentation balanced with legibility.
-- Compelling portfolio storytelling and interactive moments.
-- Refined, purposeful motion design.
+### Conflict Resolution Hierarchy *(Approved `2026-12-30`)*
+1. Approved Bending Waters Africa brand requirements.
+2. Explicit project owner decisions in `docs/creative-direction/approved-creative-direction.md`.
+3. Business objectives, SEO, accessibility (WCAG 2.2 AA), and performance requirements.
+4. The assigned reference for the specific design category *(WAAW Design's general primary status NEVER overrides categories explicitly assigned to Bending Spoons)*.
+5. WAAW Design as the general primary creative reference.
+6. Bending Spoons as the general supporting corporate reference.
 
 ### Strict Non-Cloning Boundary
 
-- Never copy exact page layouts, proprietary visuals, icons, copy, brand tokens, or source code from either reference site.
-- Synthesise the structural rigour of Bending Spoons and the creative editorial craft of WAAW Design into an original digital experience built around Bending Waters Africa's brand.
+- Never copy exact page layouts, proprietary visuals, icons, copy, brand tokens (`#1500b0`, `#c7ff9f`), font families (`General Sans`, `Instrument Serif`), or source code from either reference site.
+- Synthesise the category-assigned strengths of **WAAW Design** and **Bending Spoons** into an original light-only monochromatic digital experience built around **Bending Waters Africa's** authentic brand identity, verified business facts, and fixed Belleza/Montserrat/Inter typography.
 
 ## 3. Brand Identity Requirements
 
-- Bending Waters Africa's authentic brand identity is non-negotiable.
+- Bending Waters Africa's authentic brand identity is non-negotiable *(Verified brand requirement)*.
 - Use approved brand assets, logos, imagery, colour palettes, and verified business copy.
-- Do **not** invent an unapproved colour palette or rebrand prior to completing the brand audit and design research phase.
+- Do **not** invent an unapproved colour palette or rebrand prior to leadership sign-off.
 - Where brand assets or guidelines are unavailable, use clearly labelled neutral placeholders and request confirmation.
+
+### Approved Light-Only Monochromatic Interface Palette & Hero Polarity Record (`DEC-025`, `2026-12-31`)
+
+Authoritative specifications: **[docs/creative-direction/approved-creative-direction.md](creative-direction/approved-creative-direction.md)** & **[docs/design-system/colour-tokens.md](design-system/colour-tokens.md)** *(amend and supersede the `2026-12-30` Orange `#FF5722` UI accent, Deep Black `#0A0A0A` Hero, and alternating light/dark section rules while preserving historical brand research and official logo files)*.
+- **Approved Light-Only Monochromatic Interface Palette (`DEC-025`)**: **White `#FFFFFF`** (primary background & approved Homepage Hero background), **Off White `#F5F5F5`** (supporting sections & subtle surface differentiation), **Light Grey `#E5E5E5`** (borders & dividers), **Medium Grey `#A3A3A3`** (decorative details & inactive states ONLY — never essential text), **Dark Grey `#525252`** (supporting copy), **Near Black `#171717`** (primary body text & selected elements), and **Pure Black `#000000`** (primary visual accent, major headings, primary actions, focus indicators). Subordinate WCAG 2.2 AA greyscale helpers: `#666666` muted text (`≥ 4.82:1` AA across all light surfaces), `#737373` interactive control borders (`≥ 4.35:1`), `#262626` primary button hover (`15.13:1` AAA), `#D4D4D4` soft dividers, `#EBEBEB` muted surfaces.
+- **Strictly Light-Only Enforcement**: Never implement dark mode, automatic dark mode (`prefers-color-scheme: dark`), theme switching, dark full-width sections, dark hero backgrounds, or dark navigation overlays. `color-scheme: only light` keeps browser controls consistent even when the OS prefers dark mode.
+- **Retired UI Colour Variations**: Previously approved `#FF5722` UI accent, legacy `#FF5500`/`#C85C2A`, and Tailwind `orange-*` utilities are retired and disabled at the theme level (`--color-orange-*: initial;`). Functional status feedback remains monochromatic by default (request approval before introducing non-greyscale status accents).
+- **Photography & Media Authenticity**: Apply monochromatic/B&W photographic treatments selectively (`MediaFrame tone="monochrome"`) only where they strengthen art direction; preserve original colours for company/client logos, case studies, portfolio work, and colour-dependent imagery without altering source files.
+- **Brand Naming & Logo Artwork (`DEC-008`, `DEC-009`)**: Provisional public-facing name **`Bending Waters Africa`** (`Bending Waters` short-form); preserve existing logo artwork (do not redesign); verified black wordmark `public/logo_black.png` active provisionally until clean vector SVGs arrive.
 
 ## 4. Typography & Layout Philosophy
 
-### Approved Typography System
+### Implemented Typography System (`docs/design-system/typography-system.md`)
 
-The following three font families are approved for Bending Waters Africa and must be integrated natively via `next/font/google` during the global design system implementation phase (no local font files required):
+The three approved font families are self-hosted via `next/font/google` in `lib/fonts.ts` and exposed via `@theme inline` in `app/globals.css` with a `rem`-inclusive fluid `clamp()` scale and `.editorial-prose` reading foundation:
 
 | Token | Font Family | Role | Weight Guidance |
 | --- | --- | --- | --- |
@@ -65,9 +71,12 @@ The following three font families are approved for Bending Waters Africa and mus
 
 ## 5. Visual Consistency
 
-- Define and reuse systematic design tokens for colour, typography, spacing, border radius, and elevation once the design system is approved.
+- **Phase 08 Implemented & Amended Global Design System (`2026-12-30`, amended `2026-12-31` under `DEC-025`)**: The authoritative light-only monochromatic visual tokens, fluid typography/spacing scales, Tailwind CSS v4 `@utility` / `@layer components` helpers, `[data-surface="light | soft"]` tonal contexts, `.editorial-prose` reading styles, and 11 RSC primitives (`components/{layout,typography,ui,media}/`) are implemented in `app/globals.css` and documented in `docs/design-system/` (mandatory styling standards in `docs/design-system/tailwind-styling-conventions.md`).
+- **Phase 09 Implemented & Amended GSAP Motion Design System (`2026-12-30`, updated `2026-12-31`)**: Authoritative WAAW-informed motion tokens (`bwEditorial` = `0.2, 0.7, 0.1, 1`), modular GSAP `3.15.1` registration (`lib/motion/*`), lifecycle hooks (`hooks/motion/*`), composable wrappers (`components/motion/*`), and two isolated monochromatic signature prototypes are documented in `docs/motion-system/`.
+- **Phase 10 Implemented & Amended Production Navigation & Header System (`2026-12-30`, updated `2026-12-31` to Light-Only Monochrome)**: Authoritative WAAW-inspired persistent light-only global header (`components/navigation/*`, `data/navigation.ts`, `docs/navigation/`): symmetrical 3-track desktop bar (`xl:grid-header-3track`) with `1024px–1279px` flex spacing, transparent-over-white to crisp solid `#FFFFFF` + `#E5E5E5` scrolled transition, crawlable inline 3-zone Services descriptor panel with Off-White `/real-estate-marketing` spotlight, full-screen white numbered mobile/tablet sheet (`01`–`06`), and verified Pure Black wordmark artwork (`public/logo_black.png`).
 - Maintain consistent section padding, container widths, heading scales, and interactive state styling across all routes.
-- Ensure every interactive element has clear hover, active, and keyboard focus states aligned with the visual language.
+- Ensure every interactive element has clear hover, active, and keyboard focus states aligned with the monochromatic visual language.
+- **Phase 07 Approved Structural Blueprints (`2026-12-30`, amended `2026-12-31`)**: Authoritative page-by-page applications of the Approved Creative Direction Matrix—including the locked 8-section homepage sequence (`docs/architecture/homepage-blueprint.md`), revised White (`#FFFFFF`) Hero direction, WAAW light-only 3-track desktop header + white numbered mobile sheet (`docs/architecture/navigation-architecture.md`), responsive IA (`1920px` → `360px`), and 12 page blueprints (`docs/architecture/page-blueprints/`)—are consolidated in `docs/architecture/approved-architecture.md`.
 
 ## 6. Design Restrictions (Anti-Patterns to Avoid)
 
