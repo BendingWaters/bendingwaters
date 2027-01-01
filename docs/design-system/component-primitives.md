@@ -80,8 +80,8 @@ All Phase 08 primitives are **React Server Components** by default (zero `"use c
 ## 3. UI & Graphic Primitives (`components/ui/`)
 
 ### `SectionLabel` (`components/ui/section-label.tsx`)
-- **Responsibility**: Uppercase tracked Montserrat structural eyebrow (`12px`, `+0.14em`) with optional tabular Pure Black index (`01 /`) and Pure Black geometric marker (`bar` or `square`).
-- **Props**: `as`, `index?: string`, `tone?: "primary" | "secondary" | "muted"` *(default `"secondary"`)*, `marker?: "none" | "bar" | "square"`.
+- **Responsibility**: Uppercase tracked Montserrat structural eyebrow (`12px`, `+0.14em`) with optional tabular Pure Black index (`01 /`). Strictly typographic (`DEC-026`) — never renders decorative horizontal bars, dots, squares, or shapes before or beside label copy.
+- **Props**: `as`, `index?: string`, `tone?: "primary" | "secondary" | "muted"` *(default `"secondary"`)*.
 
 ### `Button` & `ButtonLink` (`components/ui/button.tsx`)
 - **Responsibility**: Accessible actions (`<Button>` rendering native `<button type="button">`) and crawlable CTA navigation (`<ButtonLink>` rendering Next.js `<Link>` for internal paths or `<a>` for external/protocol links).
@@ -103,8 +103,8 @@ All Phase 08 primitives are **React Server Components** by default (zero `"use c
 - **Props**: `href: string`, `variant?: "inline" | "editorial" | "nav" | "cta"`, `external?: boolean`, `showArrow?: boolean`, `active?: boolean` (sets `aria-current="page"` and Pure Black underline indicator).
 
 ### `Divider` (`components/ui/divider.tsx`)
-- **Responsibility**: Crisp `1px` greyscale hairline rule (horizontal `<hr>` or vertical `role="separator"`) consuming `--color-divider` / `--color-border-strong` with optional Pure Black architectural anchor (`accent="start" | "center"`).
-- **Props**: `orientation?: "horizontal" | "vertical"`, `tone?: "subtle" | "strong"`, `accent?: "none" | "start" | "center"`.
+- **Responsibility**: Clean `1px` greyscale structural divider (horizontal `<hr>` or vertical `role="separator"`) consuming `--color-divider` / `--color-border-strong` strictly to separate distinct sections and rows (`DEC-026`: decorative short accent bars removed).
+- **Props**: `orientation?: "horizontal" | "vertical"`, `tone?: "subtle" | "strong"`.
 
 ### `VisuallyHidden` (`components/ui/visually-hidden.tsx`)
 - **Responsibility**: Screen-reader-only helper (`sr-only`) with optional `focusable` mode consuming the shared `@layer components` `.skip-link` utility class for keyboard-revealed Skip-to-Content landmarks.

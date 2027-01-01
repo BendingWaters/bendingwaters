@@ -551,9 +551,10 @@ function SiteHeaderInner({ pathname }: SiteHeaderInnerProps) {
       <header
         data-surface="light"
         data-header-scrolled={isSolidSurface ? "true" : "false"}
-        style={{ paddingRight: "var(--scrollbar-compensation, 0px)" }}
+        aria-hidden={isMobileOpen || undefined}
+        inert={isMobileOpen}
         className={cn(
-          "fixed inset-x-0 top-0 z-header h-header border-b transition-[background-color,border-color,color] duration-base ease-editorial",
+          "fixed inset-x-0 top-0 z-header h-header border-b pr-scrollbar-safe transition-[background-color,border-color,color] duration-base ease-editorial",
           isSolidSurface
             ? "border-divider bg-background text-foreground"
             : "border-transparent bg-transparent text-foreground",
@@ -601,7 +602,7 @@ function SiteHeaderInner({ pathname }: SiteHeaderInnerProps) {
                           variant="desktop"
                           active={active}
                           onClick={handleDesktopLinkClick}
-                          className="pr-1"
+                          className="pr-1 xl:pr-1"
                         />
                         <button
                           ref={servicesToggleBtnRef}
@@ -615,7 +616,7 @@ function SiteHeaderInner({ pathname }: SiteHeaderInnerProps) {
                           }
                           onClick={handleServicesToggleClick}
                           onKeyDown={handleServicesToggleKeyDown}
-                          className="inline-flex min-h-11 min-w-10 cursor-pointer items-center justify-center rounded-subtle px-1 text-text-secondary transition-colors duration-fast hover:text-foreground"
+                          className="-ml-0.5 inline-flex min-h-11 min-w-8 cursor-pointer items-center justify-start rounded-subtle pl-1 pr-2 text-text-secondary transition-colors duration-fast hover:text-foreground"
                         >
                           <svg
                             data-services-chevron=""
@@ -674,8 +675,8 @@ function SiteHeaderInner({ pathname }: SiteHeaderInnerProps) {
               <ButtonLink
                 href={HEADER_PRIMARY_CTA.href}
                 variant="primary"
+                shape="pill"
                 size="sm"
-                arrow="right"
                 data-cta-location={HEADER_PRIMARY_CTA.analyticsLocation}
                 onClick={handleDesktopLinkClick}
                 className="whitespace-nowrap"

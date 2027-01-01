@@ -72,6 +72,8 @@ Tailwind CSS v4 `@utility` declarations compile on demand and automatically supp
 | **Semantic durations** | `duration-fast` (`160ms`), `duration-base` (`240ms`), `duration-editorial` (`420ms`) | Tokenised CSS Level 1 transition timings aligned with Phase 09 GSAP motion tokens. |
 | **Semantic z-index layers** | `z-elevated` (`10`), `z-sticky` (`20`), `z-header` (`40`), `z-overlay` (`50`), `z-modal` (`60`), `z-skip` (`100`) | Deterministic stacking order without `z-[...]` magic numbers. |
 | **GSAP SplitText mask bleed** | `split-line-mask` (`padding-bottom: 0.1em; margin-bottom: -0.1em;`) | Prevents Belleza/Montserrat descenders from clipping inside `overflow-hidden` masked line wrappers. |
+| **Compact viewport & pointer variants** | `@custom-variant short-desktop` (`max-h: 820px`, `≥ 64rem`), `@custom-variant short-landscape` (`max-h: 500px`, `< 64rem`), `@custom-variant hover-fine` (`(hover: hover) and (pointer: fine)`) | Semantic short-height laptop/mobile-landscape spacing guards and clean fine-pointer hover gating without repetitive arbitrary media prefixes (`DEC-027`, Phase 12). |
+| **WAAW homepage hero typography, bleed rail & scrollbar guard** | `text-hero-editorial` (`clamp(2.25rem, 1.45rem + 2.3vw, 3.75rem)`), `px-bleed-align`, `scroll-px-bleed-align`, `pr-scrollbar-safe` | Hero-scoped Belleza scale (`36px` mobile → `53–60px` desktop, preserving Phase 08 heading tokens globally), pixel-exact full-bleed horizontal rail gutter/snap alignment, and CLS-free scrollbar compensation across fixed header and modal overlays (`DEC-027`, Phase 12). |
 
 ### Guardrails for Adding New `@utility` Rules
 
@@ -113,8 +115,9 @@ Use `@layer components` sparingly with `@apply` strictly when:
 - **Avoid repeated arbitrary values**: If an arbitrary bracket class (`w-[...]`, `tracking-[...]`, `duration-[var(--custom)]`, `z-[var(--custom)]`, `aspect-[...]`) appears more than once across components, promote it into `@theme` or `@utility` in `app/globals.css`.
 - **Permitted one-off arbitrary values**: Isolated, optically calibrated values specific to a single element remain acceptable as Tailwind arbitrary classes rather than polluting global tokens:
   - Optical inline font calibration: `text-[0.86em]` in `HeadingEmphasis` (`components/typography/heading.tsx`) so Montserrat matches Belleza's visual x-height.
-  - Hairline optical strokes: `decoration-[1.5px]`, `underline-offset-[0.22em]`, `h-[1.5px]` underline bars on `TextLink` (`components/ui/text-link.tsx`).
-  - CSS accordion track transitions: `grid-rows-[1fr]` / `grid-rows-[0fr]` (`SignatureEcosystemPrototype`).
+  - Hairline optical strokes: `decoration-[1.5px]`, `underline-offset-[0.22em]`, `h-[1.5px]` underline bars on `TextLink` (`components/ui/text-link.tsx`) and `HP-02`'s progression bar (`components/sections/home/thesis-section.tsx`).
+  - Single-use asymmetric section track templates (e.g., `lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]` in `HP-06` and the 5-track hairline ledger in `HP-04`) — promote to `@utility` only if reused across 2+ distinct routes/sections.
+  - CSS accordion track transitions: `grid-rows-[1fr]` / `grid-rows-[0fr]` (`EcosystemShowcase`, `SignatureEcosystemPrototype`).
   - Development-only documentation table column proportions (`w-[22%]`, `min-w-[44rem]`).
 
 ---
@@ -146,7 +149,7 @@ Tailwind CSS and GSAP have clear, non-overlapping responsibilities:
 | --- | --- | --- |
 | Static layout, typography, spacing, colour, responsive grids | **Tailwind CSS** | `grid lg:grid-asymmetric-5-7 gap-editorial px-gutter py-section bg-background` |
 | Level 1 functional micro-interactions (hover/focus/active/disclosure) | **Tailwind CSS** | `transition-colors duration-base ease-editorial hover:bg-action-primary-hover`, `grid-rows-[0fr]` → `grid-rows-[1fr]` |
-| Level 2 editorial scroll choreography, text splitting, media curtains, parallax | **GSAP (`lib/motion/`, `hooks/motion/`, `components/motion/`)** | `TextReveal` (`SplitText`), `ImageReveal` (`clip-path`), `StaggerReveal`, `Parallax`, `HairlineDraw` |
+| Level 2 editorial scroll choreography, text splitting, media curtains, parallax | **GSAP (`lib/motion/`, `hooks/motion/`, `components/motion/`)** | `TextReveal` (`SplitText`), `ImageReveal` (`clip-path`), `StaggerReveal`, `Parallax` *(no animated decorative section-intro lines — `DEC-026`)* |
 | Level 3 signature timelines & multi-element coordinated interactions | **GSAP** | Navigation overlay timeline, 5-unit ecosystem choreography, monograph editorial curtain, `MagneticCta` |
 
 ### Non-Competing Property Rule
@@ -174,7 +177,7 @@ export function ExampleStatementSection() {
     <Section surface="soft" spacing="spacious" aria-labelledby="statement-heading">
       <Container size="standard">
         <EditorialGrid variant="asymmetric-5-7" gap="editorial" align="start">
-          <SectionLabel index="01" marker="bar" tone="secondary">
+          <SectionLabel index="01" tone="secondary">
             Strategic positioning
           </SectionLabel>
 

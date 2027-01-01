@@ -4,26 +4,38 @@ import { cn } from "@/lib/utils";
 
 export type ButtonVariant = "primary" | "secondary" | "outline" | "editorial";
 export type ButtonSize = "sm" | "md" | "lg";
+export type ButtonShape = "subtle" | "pill";
 export type ButtonArrow = "none" | "right" | "up-right";
 
 const BASE_CLASSES =
-  "group inline-flex items-center justify-center gap-2.5 font-body font-semibold tracking-subtle select-none transition-[background-color,color,border-color,transform] duration-base ease-editorial cursor-pointer disabled:pointer-events-none disabled:cursor-not-allowed aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed active:translate-y-px";
+  "group inline-flex items-center justify-center gap-2.5 font-body font-semibold tracking-subtle select-none transition-[background-color,color,border-color,translate] duration-base ease-editorial cursor-pointer disabled:cursor-not-allowed aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed active:translate-y-px";
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    "rounded-subtle bg-action-primary text-action-primary-foreground border border-action-primary hover:bg-action-primary-hover hover:border-action-primary-hover disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
+    "bg-action-primary text-action-primary-foreground border border-action-primary hover:bg-action-primary-hover hover:border-action-primary-hover disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
   secondary:
-    "rounded-subtle bg-action-secondary text-action-secondary-foreground border border-foreground hover:bg-action-primary hover:text-action-primary-foreground hover:border-action-primary disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
+    "bg-action-secondary text-action-secondary-foreground border border-foreground hover:bg-action-primary hover:text-action-primary-foreground hover:border-action-primary disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
   outline:
-    "rounded-subtle bg-transparent text-foreground border border-border-strong hover:border-foreground hover:bg-surface disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
+    "bg-transparent text-foreground border border-border-strong hover:border-foreground hover:bg-surface disabled:bg-disabled-bg disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:bg-disabled-bg aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
   editorial:
     "rounded-none bg-transparent text-foreground border-b border-border-strong px-0 hover:border-foreground hover:text-text-secondary disabled:text-disabled-fg disabled:border-disabled-border aria-disabled:text-disabled-fg aria-disabled:border-disabled-border",
+};
+
+const SHAPE_CLASSES: Record<ButtonShape, string> = {
+  subtle: "rounded-subtle",
+  pill: "rounded-full",
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
   sm: "min-h-11 px-4 py-2 text-body-sm",
   md: "min-h-12 px-6 py-3 text-body-sm",
   lg: "min-h-14 px-8 py-3.5 text-body",
+};
+
+const PILL_SIZE_CLASSES: Record<ButtonSize, string> = {
+  sm: "min-h-11 px-4 py-2 text-body-sm min-[390px]:px-5.5",
+  md: "min-h-12 px-6 py-3 text-body-sm sm:px-7",
+  lg: "min-h-14 px-7 py-3.5 text-body sm:px-8",
 };
 
 const EDITORIAL_SIZE_CLASSES: Record<ButtonSize, string> = {
@@ -97,18 +109,28 @@ function LoadingSpinner() {
 export function getButtonClasses({
   variant = "primary",
   size = "md",
+  shape = "subtle",
   fullWidth = false,
   className,
 }: {
   variant?: ButtonVariant;
   size?: ButtonSize;
+  shape?: ButtonShape;
   fullWidth?: boolean;
   className?: string;
 }) {
+  const sizeClass =
+    variant === "editorial"
+      ? EDITORIAL_SIZE_CLASSES[size]
+      : shape === "pill"
+        ? PILL_SIZE_CLASSES[size]
+        : SIZE_CLASSES[size];
+
   return cn(
     BASE_CLASSES,
+    variant !== "editorial" && SHAPE_CLASSES[shape],
     VARIANT_CLASSES[variant],
-    variant === "editorial" ? EDITORIAL_SIZE_CLASSES[size] : SIZE_CLASSES[size],
+    sizeClass,
     fullWidth && "w-full",
     className,
   );
@@ -117,6 +139,7 @@ export function getButtonClasses({
 export interface ButtonProps extends ComponentPropsWithoutRef<"button"> {
   variant?: ButtonVariant;
   size?: ButtonSize;
+  shape?: ButtonShape;
   arrow?: ButtonArrow;
   fullWidth?: boolean;
   loading?: boolean;
@@ -132,6 +155,7 @@ export function Button({
   type = "button",
   variant = "primary",
   size = "md",
+  shape = "subtle",
   arrow = "none",
   fullWidth = false,
   loading = false,
@@ -149,7 +173,7 @@ export function Button({
       type={type}
       disabled={isDisabled}
       aria-busy={loading || undefined}
-      className={getButtonClasses({ variant, size, fullWidth, className })}
+      className={getButtonClasses({ variant, size, shape, fullWidth, className })}
       {...props}
     >
       {loading ? <LoadingSpinner /> : null}
@@ -164,6 +188,7 @@ export interface ButtonLinkProps
   href: string;
   variant?: ButtonVariant;
   size?: ButtonSize;
+  shape?: ButtonShape;
   arrow?: ButtonArrow;
   fullWidth?: boolean;
   external?: boolean;
@@ -183,6 +208,7 @@ export function ButtonLink({
   href,
   variant = "primary",
   size = "md",
+  shape = "subtle",
   arrow = "none",
   fullWidth = false,
   external,
@@ -193,7 +219,7 @@ export function ButtonLink({
   ref,
   ...props
 }: ButtonLinkProps) {
-  const classes = getButtonClasses({ variant, size, fullWidth, className });
+  const classes = getButtonClasses({ variant, size, shape, fullWidth, className });
   const shouldUseAnchor = external || isExternalHref(href) || href.startsWith("#");
 
   if (shouldUseAnchor) {

@@ -40,9 +40,8 @@ All hooks and client wrappers use strict TypeScript (`strict: true`, zero `any`)
 - **Boundary**: `"use client"` overflow-clipped container wrapping inner visual media.
 - **Props**: `distance`, `scrub`, `start`, `end`, `enableOnMobile`, `disabled`, `simulateReducedMotion`, `markers`, `className`.
 
-### `<HairlineDraw>` (`components/motion/hairline-draw.tsx`)
-- **Boundary**: `"use client"` `aria-hidden` monochromatic SVG hairline (`pathLength="1"`).
-- **Props**: `tone?: "accent" | "subtle" | "strong"` (`"accent"` = Pure Black `text-foreground`, `"subtle"` = `text-divider`, `"strong"` = `text-border-strong`), `duration`, `delay`, `ease`, `start`, `once`, `immediate`, `disabled`, `simulateReducedMotion`, `markers`, `className`.
+### Retired Component (`DEC-026`, `2026-12-31`): `<HairlineDraw>`
+- Removed under `DEC-026` (*Design Requirement Clarification — Remove Decorative Label Lines*). Do not introduce animated decorative horizontal lines alongside section introductions or headings; use static structural `<Divider />` only where a genuine structural separation is required.
 
 ### `<InteractiveCardMotion>` (`components/motion/interactive-card-motion.tsx`)
 - **Boundary**: `"use client"` lean core-GSAP wrapper animating descendant `[data-rig-layer]` SVG parts on mouse `pointerenter` and keyboard focus entry.

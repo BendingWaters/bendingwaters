@@ -96,6 +96,10 @@ export interface MediaFrameProps {
   caption?: ReactNode;
   /** Optional static video poster overlay indicator (downloads zero video bytes). */
   videoPoster?: VideoPosterMeta;
+  /** Optional responsive aspect/layout classes applied to the inner aspect box. */
+  frameClassName?: string;
+  /** Wraps the image in a relative `[data-motion-parallax-target]` layer for scroll parallax. */
+  enableParallaxLayer?: boolean;
   className?: string;
   imageClassName?: string;
   ref?: Ref<HTMLElement>;
@@ -120,17 +124,40 @@ export function MediaFrame({
   preload = false,
   loading,
   fetchPriority,
-  quality = 80,
+  quality = 75,
   unoptimized = false,
   decorative = false,
   caption,
   videoPoster,
+  frameClassName,
+  enableParallaxLayer = false,
   className,
   imageClassName,
   ref,
 }: MediaFrameProps) {
   const imageAlt = decorative ? "" : alt;
   const resolvedLoading = preload ? undefined : (loading ?? "lazy");
+
+  const renderedImage = (
+    <Image
+      src={src}
+      alt={imageAlt}
+      aria-hidden={decorative || undefined}
+      fill
+      sizes={sizes}
+      preload={preload}
+      loading={resolvedLoading}
+      fetchPriority={fetchPriority}
+      quality={quality}
+      unoptimized={unoptimized}
+      className={cn(
+        OBJECT_FIT_CLASSES[objectFit],
+        OBJECT_POSITION_CLASSES[objectPosition],
+        tone === "monochrome" && "grayscale",
+        imageClassName,
+      )}
+    />
+  );
 
   const frame = (
     <div
@@ -146,26 +173,16 @@ export function MediaFrame({
           "relative w-full overflow-hidden",
           ASPECT_CLASSES[aspectRatio],
           surfaceMat !== "none" && "rounded-subtle",
+          frameClassName,
         )}
       >
-        <Image
-          src={src}
-          alt={imageAlt}
-          aria-hidden={decorative || undefined}
-          fill
-          sizes={sizes}
-          preload={preload}
-          loading={resolvedLoading}
-          fetchPriority={fetchPriority}
-          quality={quality}
-          unoptimized={unoptimized}
-          className={cn(
-            OBJECT_FIT_CLASSES[objectFit],
-            OBJECT_POSITION_CLASSES[objectPosition],
-            tone === "monochrome" && "grayscale",
-            imageClassName,
-          )}
-        />
+        {enableParallaxLayer ? (
+          <div data-motion-parallax-target="" className="relative h-full w-full">
+            {renderedImage}
+          </div>
+        ) : (
+          renderedImage
+        )}
 
         {videoPoster ? (
           <div
@@ -195,7 +212,7 @@ export function MediaFrame({
     return (
       <figure ref={ref as Ref<HTMLElement>} className={cn("min-w-0", className)}>
         {frame}
-        <figcaption className="mt-3 flex items-baseline justify-between gap-4 font-body text-caption text-text-muted">
+        <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1.5 font-body text-caption text-text-muted">
           {caption}
         </figcaption>
       </figure>

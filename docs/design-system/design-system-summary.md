@@ -28,10 +28,10 @@ The amended system brings together:
 - `components/layout/editorial-grid.tsx` — `EditorialGrid` (9 responsive grid variants) & `GridItem`.
 - `components/typography/heading.tsx` — `Heading` & inline `HeadingEmphasis`.
 - `components/typography/text.tsx` — `Text` primitive (`lead`, `body-lg`, `body`, `body-sm`, `caption`, `meta`).
-- `components/ui/section-label.tsx` — Tracked Montserrat `SectionLabel` with optional tabular index & Brand Orange markers.
+- `components/ui/section-label.tsx` — Pure typographic tracked Montserrat `SectionLabel` with optional tabular index (zero decorative bars/squares under `DEC-026`).
 - `components/ui/button.tsx` — Native `Button` & crawlable `ButtonLink` (`primary`, `secondary`, `outline`, `editorial`).
 - `components/ui/text-link.tsx` — Accessible `TextLink` (`inline`, `editorial`, `nav`, `cta`, external handling).
-- `components/ui/divider.tsx` — Horizontal/vertical hairline `Divider` with optional Brand Orange accent bar.
+- `components/ui/divider.tsx` — Pure 1px horizontal/vertical structural `Divider` (decorative accent anchor removed under `DEC-026`).
 - `components/ui/visually-hidden.tsx` — `VisuallyHidden` screen-reader & focusable skip-link primitive.
 - `components/media/media-frame.tsx` — Next.js 16 `MediaFrame` (`preload`, aspect ratios, studio mats, captions, static video poster).
 - `app/design-system/page.tsx`, `app/design-system/_data.ts`, `app/design-system/_placeholders/*.png` — Development-only preview route (`404` + `noindex` in production).

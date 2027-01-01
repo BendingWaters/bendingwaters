@@ -237,11 +237,7 @@ export function NavigationTimelinePrototype({
     >
       {/* Simulated Compact Light Top Bar inside Prototype Frame */}
       <div className="relative z-20 flex items-center justify-between gap-4 border-b border-divider bg-background px-6 py-4">
-        <div className="flex items-center gap-3">
-          <span
-            aria-hidden="true"
-            className="inline-block h-2.5 w-2.5 bg-foreground"
-          />
+        <div className="flex items-center">
           <Text
             as="span"
             variant="meta"
@@ -286,7 +282,7 @@ export function NavigationTimelinePrototype({
       {/* Prototype Canvas Body */}
       <div className="relative min-h-[29rem] bg-background p-6 md:p-10">
         <div className="max-w-lg space-y-4">
-          <SectionLabel tone="secondary" marker="bar">
+          <SectionLabel tone="secondary">
             Reversible GSAP Timeline Verification
           </SectionLabel>
           <Heading as="h3" size="h3">

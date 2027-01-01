@@ -57,7 +57,7 @@ export function ServicesDropdown({
         className="invisible fixed inset-x-0 bottom-0 top-header z-0 bg-pure-black/20 opacity-0"
       />
 
-      {/* Structured 3-zone light editorial dropdown panel */}
+      {/* Structured 3-zone light editorial dropdown panel (viewport-safe scroll on short laptops) */}
       <div
         ref={panelRef}
         id={id}
@@ -67,16 +67,16 @@ export function ServicesDropdown({
         onPointerEnter={onPointerEnter}
         onPointerLeave={onPointerLeave}
         onBlur={onBlur}
-        className="invisible fixed inset-x-0 top-header z-elevated border-b border-divider bg-background text-foreground opacity-0"
+        className="invisible fixed inset-x-0 top-header z-elevated max-h-[calc(100dvh-var(--header-height))] overflow-y-auto overscroll-contain border-b border-divider bg-background text-foreground opacity-0"
       >
-        <Container size="standard" className="py-8 xl:py-10">
-          <div className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)_minmax(0,1fr)] gap-8 xl:gap-10">
+        <Container size="standard" className="py-6 xl:py-9">
+          <div className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,0.85fr)_minmax(0,1fr)] gap-6 xl:gap-10">
             {/* Zone 1: Core Capabilities */}
             <div data-services-zone="" className="space-y-4">
-              <SectionLabel as="p" tone="muted" marker="square">
+              <SectionLabel as="p" tone="muted">
                 Core Capabilities
               </SectionLabel>
-              <ul className="grid grid-cols-2 gap-x-5 gap-y-2">
+              <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5 xl:gap-x-5 xl:gap-y-2">
                 {SERVICES_CAPABILITY_LINKS.map((item) => (
                   <li key={item.id}>
                     <NavigationLink
@@ -101,9 +101,9 @@ export function ServicesDropdown({
             {/* Zone 2: By Growth Stage */}
             <div
               data-services-zone=""
-              className="space-y-4 border-l border-divider pl-8"
+              className="space-y-4 border-l border-divider pl-6 xl:pl-8"
             >
-              <SectionLabel as="p" tone="muted" marker="square">
+              <SectionLabel as="p" tone="muted">
                 By Growth Stage
               </SectionLabel>
               <ul className="space-y-2">
@@ -142,7 +142,7 @@ export function ServicesDropdown({
                 )}
               >
                 <div className="space-y-3">
-                  <SectionLabel as="span" tone="primary" marker="bar">
+                  <SectionLabel as="span" tone="primary">
                     {REAL_ESTATE_SPOTLIGHT.eyebrow}
                   </SectionLabel>
                   <p className="font-display text-h3 text-foreground text-balance">

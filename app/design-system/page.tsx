@@ -69,7 +69,7 @@ export default function DesignSystemPreviewPage() {
         <Container size="standard">
           <div className="flex flex-col gap-editorial">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-divider pb-6">
-              <SectionLabel index="00" marker="square" tone="primary">
+              <SectionLabel index="00" tone="primary">
                 Development-Only Design System Preview · Light-Only Monochromatic Amendment
               </SectionLabel>
               <div className="flex flex-wrap items-center gap-4">
@@ -142,7 +142,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="01" marker="bar">
+                  <SectionLabel index="01">
                     Monochromatic Architecture
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -243,7 +243,7 @@ export default function DesignSystemPreviewPage() {
                 {/* Retired Orange UI Tokens + Monochromatic Functional Status States */}
                 <div className="space-y-6">
                   <div className="space-y-3 rounded-frame border border-border bg-surface p-6">
-                    <SectionLabel tone="primary" marker="square">
+                    <SectionLabel tone="primary">
                       Retired UI Colours — Corporate vs. Interface Distinction
                     </SectionLabel>
                     <Text variant="body-sm" tone="secondary">
@@ -509,7 +509,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="02" marker="bar">
+                  <SectionLabel index="02">
                     Typography System
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -714,7 +714,7 @@ export default function DesignSystemPreviewPage() {
                         Section Label · Montserrat 600 · 12px · +0.14em
                       </Text>
                       <div>
-                        <SectionLabel index="03" marker="bar">
+                        <SectionLabel index="03">
                           Sample Section Label &amp; Index
                         </SectionLabel>
                       </div>
@@ -736,7 +736,7 @@ export default function DesignSystemPreviewPage() {
           <Container size="standard">
             <div className="space-y-editorial">
               <div className="flex flex-wrap items-center justify-between gap-4 border-b border-divider pb-6">
-                <SectionLabel index="02B" marker="square" tone="primary">
+                <SectionLabel index="02B" tone="primary">
                   Typographic Composition · Framed Off-White Inset Panel
                 </SectionLabel>
                 <Text as="span" variant="meta" tone="muted">
@@ -771,7 +771,7 @@ export default function DesignSystemPreviewPage() {
                     </Heading>
                   </div>
 
-                  <Divider accent="start" />
+                  <Divider />
 
                   <div className="space-y-3">
                     <Text variant="meta" tone="muted">
@@ -820,7 +820,7 @@ export default function DesignSystemPreviewPage() {
           <Container size="standard">
             <EditorialGrid variant="asymmetric-4-8" gap="editorial">
               <div className="space-y-4">
-                <SectionLabel index="03" marker="bar">
+                <SectionLabel index="03">
                   Editorial Reading System
                 </SectionLabel>
                 <Heading as="h2" size="h3">
@@ -948,7 +948,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="04" marker="bar">
+                  <SectionLabel index="04">
                     Spacing &amp; Layout System
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1159,7 +1159,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="05" marker="bar">
+                  <SectionLabel index="05">
                     Interactive &amp; Graphic Primitives
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1390,20 +1390,14 @@ export default function DesignSystemPreviewPage() {
                     </div>
                     <div className="space-y-2">
                       <Text variant="meta" tone="muted">
-                        Pure Black Architectural Anchor (`accent=&quot;start&quot;`)
+                        Section Labels &amp; Coordinates (Pure Typography — Zero Decorative Strokes)
                       </Text>
-                      <Divider accent="start" />
-                    </div>
-                    <div className="space-y-2">
-                      <Text variant="meta" tone="muted">
-                        Section Labels &amp; Coordinates
-                      </Text>
-                      <div className="flex flex-wrap items-center gap-5 pt-1">
-                        <SectionLabel index="01" marker="bar">
-                          Bar Marker
+                      <div className="flex flex-wrap items-center gap-6 pt-1">
+                        <SectionLabel index="01" tone="primary">
+                          Primary Label
                         </SectionLabel>
-                        <SectionLabel index="02" marker="square">
-                          Square Marker
+                        <SectionLabel index="02" tone="secondary">
+                          Secondary Label
                         </SectionLabel>
                         <SectionLabel tone="muted">Muted Label</SectionLabel>
                       </div>
@@ -1469,7 +1463,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="06" marker="bar">
+                  <SectionLabel index="06">
                     Media Presentation
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1578,7 +1572,7 @@ export default function DesignSystemPreviewPage() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="07" marker="bar">
+                  <SectionLabel index="07">
                     Accessibility &amp; Motion Readiness
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1601,7 +1595,7 @@ export default function DesignSystemPreviewPage() {
 
               <EditorialGrid variant="3-col" gap="default">
                 <div className="space-y-3 rounded-frame border border-border bg-surface p-6">
-                  <SectionLabel tone="primary" marker="square">
+                  <SectionLabel tone="primary">
                     Keyboard Focus Verification
                   </SectionLabel>
                   <Text variant="body-sm" tone="secondary">
@@ -1626,7 +1620,7 @@ export default function DesignSystemPreviewPage() {
                 </div>
 
                 <div className="space-y-3 rounded-frame border border-border bg-surface p-6">
-                  <SectionLabel tone="primary" marker="square">
+                  <SectionLabel tone="primary">
                     Reduced-Motion Preference
                   </SectionLabel>
                   <Text variant="body-sm" tone="secondary">
@@ -1635,25 +1629,17 @@ export default function DesignSystemPreviewPage() {
                     content.
                   </Text>
                   <div className="pt-2">
-                    <span className="inline-flex items-center gap-2 rounded-subtle border border-border-strong bg-background px-3 py-1.5 font-heading text-label font-semibold uppercase text-foreground motion-reduce:hidden">
-                      <span
-                        className="h-2 w-2 rounded-full bg-foreground"
-                        aria-hidden="true"
-                      />
+                    <span className="inline-flex items-center rounded-subtle border border-border-strong bg-background px-3 py-1.5 font-heading text-label font-semibold uppercase text-foreground motion-reduce:hidden">
                       Standard Motion Active
                     </span>
-                    <span className="hidden items-center gap-2 rounded-subtle border-2 border-foreground bg-background px-3 py-1.5 font-heading text-label font-semibold uppercase text-foreground motion-reduce:inline-flex">
-                      <span
-                        className="h-2 w-2 bg-foreground"
-                        aria-hidden="true"
-                      />
+                    <span className="hidden items-center rounded-subtle border-2 border-foreground bg-background px-3 py-1.5 font-heading text-label font-semibold uppercase text-foreground motion-reduce:inline-flex">
                       Reduced Motion Active
                     </span>
                   </div>
                 </div>
 
                 <div className="space-y-3 rounded-frame border border-border bg-surface p-6">
-                  <SectionLabel tone="primary" marker="square">
+                  <SectionLabel tone="primary">
                     Screen-Reader &amp; Target Discipline
                   </SectionLabel>
                   <Text variant="body-sm" tone="secondary">

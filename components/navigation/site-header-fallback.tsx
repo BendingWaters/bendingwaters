@@ -41,12 +41,14 @@ export function SiteHeaderStaticFallback() {
                     href={item.href}
                     label={item.label}
                     variant="desktop"
-                    className={item.hasDesktopDropdown ? "pr-1" : undefined}
+                    className={
+                      item.hasDesktopDropdown ? "pr-1 xl:pr-1" : undefined
+                    }
                   />
                   {item.hasDesktopDropdown ? (
                     <span
                       aria-hidden="true"
-                      className="inline-flex min-h-11 min-w-10 items-center justify-center px-1 text-text-secondary"
+                      className="-ml-0.5 inline-flex min-h-11 min-w-8 items-center justify-start pl-1 pr-2 text-text-secondary"
                     >
                       <svg
                         viewBox="0 0 16 16"
@@ -73,8 +75,8 @@ export function SiteHeaderStaticFallback() {
               <ButtonLink
                 href={HEADER_PRIMARY_CTA.href}
                 variant="primary"
+                shape="pill"
                 size="sm"
-                arrow="right"
                 className="whitespace-nowrap"
               >
                 {HEADER_PRIMARY_CTA.label}
@@ -83,7 +85,7 @@ export function SiteHeaderStaticFallback() {
 
             <span
               aria-hidden="true"
-              className="inline-flex min-h-11 min-w-11 items-center justify-center gap-3 rounded-subtle border border-border-strong px-3.5 py-2 font-body text-body-sm font-medium text-foreground lg:hidden"
+              className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2.5 rounded-full border border-border-strong px-4 py-2 font-body text-body-sm font-medium text-foreground lg:hidden"
             >
               <span>Menu</span>
               <span className="flex h-3 w-4 flex-col justify-between">

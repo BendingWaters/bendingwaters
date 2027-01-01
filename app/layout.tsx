@@ -10,7 +10,8 @@ export const metadata: Metadata = {
     default: "Bending Waters Africa",
     template: "%s | Bending Waters Africa",
   },
-  description: "Bending Waters Africa — New website under development.",
+  description:
+    "Bending Waters Africa is a strategic growth and marketing agency building brand identity, digital platforms, SEO, real estate marketing, and technology systems across Africa.",
 };
 
 export const viewport: Viewport = {

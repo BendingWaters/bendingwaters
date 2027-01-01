@@ -19,7 +19,8 @@ Never render raw uncropped uploads (such as the legacy site's `11,000px–24,000
 | **`1/1`** | Editorial author headshots (`AuthorBioCard`) & compact square monograph pairs. |
 | **`21/9`** | Ultra-wide architectural panoramic dividers (used sparingly). |
 
-### Radii, Light Studio Mats & Selective Photographic Tone (`DEC-025`, `2026-12-31`)
+### Radii, Light Studio Mats, Responsive Framing & Selective Photographic Tone (`DEC-025`, `2026-12-31`)
+- **Responsive Aspect Overrides & Parallax Layering (Phase 11)**: Pass `frameClassName` (e.g., `aspectRatio="16/9"` with `frameClassName="md:aspect-panorama"`) for breakpoint-adaptive framing without CLS, and pass `enableParallaxLayer` when driving an isolated `[data-motion-parallax-target]` inner scroll layer beneath a stationary bordered frame. Default `quality` is `75` to match Next.js `16.5.3`'s built-in `images.qualities: [75]` without dev coercion warnings.
 - **Tight Monograph Galleries**: Pair `radius="none"` with `<EditorialGrid gap="media">` (`6px–8px`) for WAAW-inspired case study visual sequences.
 - **Standard Editorial Plates**: Use `radius="frame"` (`8px`) on standalone images and preview cards.
 - **Light Greyscale Studio Mats (`surfaceMat`)**: Frame diverse client work on `surfaceMat="soft"` (`#F5F5F5`) or `surfaceMat="muted"` (`#EBEBEB`) mats so authentic portfolio photography integrates cleanly into the light-only monochromatic layout (dark/charcoal mats are retired).

@@ -1,6 +1,7 @@
 "use client";
 
 import type { RefObject } from "react";
+import { useRef } from "react";
 import { resolveEase } from "@/lib/motion/easings";
 import { gsap, useGSAP } from "@/lib/motion/gsap";
 import { ensureScrollTriggerRegistered } from "@/lib/motion/scroll-trigger";
@@ -61,6 +62,10 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
     targetSelector,
   } = options;
 
+  const hasRevealedRef = useRef(false);
+  const configSig = `${mode}|${duration}|${delay}|${stagger ?? ""}|${maxTotalStagger}|${ease}|${start}|${once}|${immediate}|${intensity}|${markers}|${targetSelector ?? ""}`;
+  const prevConfigSigRef = useRef(configSig);
+
   useGSAP(
     () => {
       ensureScrollTriggerRegistered();
@@ -69,7 +74,13 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
       }
 
       const root = containerRef.current;
+      if (prevConfigSigRef.current !== configSig) {
+        hasRevealedRef.current = false;
+        prevConfigSigRef.current = configSig;
+      }
+
       if (!root || disabled || simulateReducedMotion) {
+        hasRevealedRef.current = false;
         return;
       }
 
@@ -93,7 +104,12 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
           const isCompact = Boolean(context.conditions?.isCompact);
           const reduceMotion = Boolean(context.conditions?.reduceMotion);
 
-          if (reduceMotion) {
+          if (reduceMotion || (once && hasRevealedRef.current)) {
+            return;
+          }
+
+          if (once && !immediate && root.getBoundingClientRect().bottom < 0) {
+            hasRevealedRef.current = true;
             return;
           }
 
@@ -127,6 +143,11 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
               delay,
               ease: resolveEase(ease),
               clearProps: once ? "transform,opacity" : undefined,
+              onComplete: once
+                ? () => {
+                    hasRevealedRef.current = true;
+                  }
+                : undefined,
               scrollTrigger: immediate
                 ? undefined
                 : {
@@ -165,7 +186,8 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
             deepSlice: true,
             autoSplit: effectiveMode === "lines",
             onSplit(self) {
-              if (hasCompletedOnce) {
+              if (hasCompletedOnce || (once && hasRevealedRef.current)) {
+                self.revert();
                 return;
               }
 
@@ -211,6 +233,7 @@ export function useTextReveal<T extends HTMLElement = HTMLElement>(
                 onComplete: once
                   ? () => {
                       hasCompletedOnce = true;
+                      hasRevealedRef.current = true;
                       // Restore pristine original heading DOM and disconnect ResizeObserver
                       self.revert();
                     }

@@ -206,7 +206,7 @@ export function SignatureEcosystemPrototype({
     >
       <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4 border-b border-divider pb-6">
         <div className="space-y-2">
-          <SectionLabel index="S01" marker="bar" tone="primary">
+          <SectionLabel index="S01" tone="primary">
             Signature Prototype 01 · Kinetic Conduit &amp; Plate Unveil
           </SectionLabel>
           <Heading as="h3" size="h2">

@@ -34,10 +34,10 @@ export interface SignatureMonographPrototypeProps {
  * Signature Prototype 02 — "Coordinated Typographic & Monograph Curtain Sequence"
  *
  * Synthesises Bending Spoons monumental display typography with WAAW Design's
- * masked line reveals, Pure Black hairline draws, alternating 1.3:1 monograph
- * clip-path curtains, and bounded desktop-only scroll parallax.
+ * masked line reveals, alternating 1.3:1 monograph clip-path curtains, and
+ * bounded desktop-only scroll parallax.
  *
- * Decouples SplitText from the media/hairline timeline so responsive text re-splits
+ * Decouples SplitText from the media timeline so responsive text re-splits
  * never tear down or reset unrelated media curtains.
  */
 export function SignatureMonographPrototype({
@@ -62,7 +62,6 @@ export function SignatureMonographPrototype({
       }
 
       const headline = root.querySelector<HTMLElement>("[data-mono-headline]");
-      const hairline = root.querySelector<SVGLineElement>("[data-mono-hairline]");
       const frames = root.querySelectorAll<HTMLElement>("[data-motion-media-frame]");
       const images = root.querySelectorAll<HTMLElement>("img");
       const meta = root.querySelector<HTMLElement>("[data-mono-meta]");
@@ -95,22 +94,8 @@ export function SignatureMonographPrototype({
                 invalidateOnRefresh: true,
               };
 
-          // 1. Independent media, hairline & caption choreography (unaffected by text resizes)
+          // 1. Independent media & caption choreography (unaffected by text resizes)
           const mediaTl = gsap.timeline({ scrollTrigger: scrollTriggerOpts });
-
-          if (hairline) {
-            mediaTl.fromTo(
-              hairline,
-              { strokeDashoffset: 1 },
-              {
-                strokeDashoffset: 0,
-                duration: MOTION_DURATIONS.extended * scale,
-                ease: resolvedEase,
-                clearProps: "strokeDashoffset",
-              },
-              0.14 * scale,
-            );
-          }
 
           if (frames.length > 0) {
             mediaTl.fromTo(
@@ -201,9 +186,9 @@ export function SignatureMonographPrototype({
       ref={scopeRef}
       className="space-y-8 rounded-panel border border-border bg-background p-6 md:p-10"
     >
-      <div className="flex flex-wrap items-start justify-between gap-4">
+      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-divider pb-6">
         <div className="max-w-3xl space-y-3">
-          <SectionLabel index="S02" marker="bar" tone="primary">
+          <SectionLabel index="S02" tone="primary">
             Signature Prototype 02 · Monograph Typographic &amp; Curtain Sequence
           </SectionLabel>
           <Heading as="h3" size="h1" data-mono-headline="">
@@ -223,27 +208,6 @@ export function SignatureMonographPrototype({
           Replay Sequence
         </Button>
       </div>
-
-      {/* Synchronised Pure Black Hairline SVG */}
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 1000 2"
-        preserveAspectRatio="none"
-        className="block h-0.5 w-full text-foreground"
-      >
-        <line
-          data-mono-hairline=""
-          x1="0"
-          y1="1"
-          x2="1000"
-          y2="1"
-          stroke="currentColor"
-          strokeWidth="2"
-          pathLength={1}
-          strokeDasharray={1}
-          strokeDashoffset={0}
-        />
-      </svg>
 
       {/* Alternating 1.3fr : 1fr WAAW Monograph Spread */}
       <EditorialGrid variant="asymmetric-13-10" gap="default">
@@ -282,8 +246,8 @@ export function SignatureMonographPrototype({
             </Text>
             <Text variant="body-sm" tone="secondary">
               Decoupled masked Belleza + Montserrat lines revert cleanly on
-              completion while synchronized Pure Black SVG hairline and media
-              curtains clear inline props for zero idle overhead.
+              completion while synchronized media curtains clear inline props
+              for zero idle overhead.
             </Text>
           </div>
         </div>

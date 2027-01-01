@@ -1,6 +1,7 @@
 "use client";
 
 import type { RefObject } from "react";
+import { useRef } from "react";
 import { resolveEase } from "@/lib/motion/easings";
 import { gsap, useGSAP } from "@/lib/motion/gsap";
 import { getRevealFromVars } from "@/lib/motion/presets";
@@ -44,11 +45,21 @@ export function useStaggerReveal<T extends HTMLElement = HTMLElement>(
     markers = false,
   } = options;
 
+  const hasRevealedRef = useRef(false);
+  const configSig = `${itemSelector}|${direction}|${distance ?? ""}|${duration}|${delay}|${stagger}|${maxTotalStagger}|${ease}|${start}|${once}|${immediate}|${intensity}|${markers}`;
+  const prevConfigSigRef = useRef(configSig);
+
   useGSAP(
     () => {
       ensureScrollTriggerRegistered();
       const container = containerRef.current;
+      if (prevConfigSigRef.current !== configSig) {
+        hasRevealedRef.current = false;
+        prevConfigSigRef.current = configSig;
+      }
+
       if (!container || disabled || simulateReducedMotion) {
+        hasRevealedRef.current = false;
         return;
       }
 
@@ -69,7 +80,12 @@ export function useStaggerReveal<T extends HTMLElement = HTMLElement>(
           const isCompact = Boolean(context.conditions?.isCompact);
           const reduceMotion = Boolean(context.conditions?.reduceMotion);
 
-          if (reduceMotion) {
+          if (reduceMotion || (once && hasRevealedRef.current)) {
+            return;
+          }
+
+          if (once && !immediate && container.getBoundingClientRect().bottom < 0) {
+            hasRevealedRef.current = true;
             return;
           }
 
@@ -104,6 +120,11 @@ export function useStaggerReveal<T extends HTMLElement = HTMLElement>(
             stagger: cappedStagger,
             ease: resolveEase(ease),
             clearProps: once ? "transform,opacity" : undefined,
+            onComplete: once
+              ? () => {
+                  hasRevealedRef.current = true;
+                }
+              : undefined,
             scrollTrigger: immediate
               ? undefined
               : {

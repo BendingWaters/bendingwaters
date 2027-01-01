@@ -258,7 +258,7 @@ export const PRIMARY_NAVIGATION: readonly PrimaryNavigationItem[] = [
 
 export const HEADER_PRIMARY_CTA: NavigationCtaConfig = {
   id: "cta-book-consultation",
-  label: "Book a Consultation",
+  label: "Book a consultation",
   href: "/contact",
   isPrimaryCta: true,
   routeStatus: "planned-p1",

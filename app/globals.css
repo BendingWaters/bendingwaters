@@ -8,6 +8,15 @@
 @source "../hooks";
 @source "../lib";
 
+/* Compact-height desktop laptop guard (1280x720 and 1440x780-820 with browser chrome) */
+@custom-variant short-desktop (@media (max-height: 820px) and (min-width: 64rem));
+
+/* Compact mobile/tablet landscape viewport guard (e.g., 844x390, 667x375) */
+@custom-variant short-landscape (@media (max-height: 500px) and (max-width: 63.99rem));
+
+/* Fine-pointer hover capability guard (avoids sticky hover illusions on touch devices) */
+@custom-variant hover-fine (@media (hover: hover) and (pointer: fine));
+
 /* ==========================================================================
    Bending Waters Africa — Light-Only Monochromatic Design System Tokens
    Approved Creative Direction Amendment (2026-12-31, DEC-025).
@@ -308,6 +317,34 @@
 
 @utility grid-header-3track {
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+/* CLS-free scrollbar gutter compensation shared across fixed header and modal overlays */
+@utility pr-scrollbar-safe {
+  padding-right: var(--scrollbar-compensation, 0px);
+}
+
+/* WAAW-calibrated homepage hero display scale (36px mobile -> 53-60px desktop; preserves Phase 08 scale) */
+@utility text-hero-editorial {
+  font-size: clamp(2.25rem, 1.45rem + 2.3vw, 3.75rem);
+  line-height: var(--tw-leading, 1.08);
+  letter-spacing: var(--tw-tracking, -0.025em);
+}
+
+/* Full-bleed horizontal showcase padding aligned pixel-for-pixel to standard container content gutter */
+@utility px-bleed-align {
+  padding-inline: max(
+    var(--spacing-gutter),
+    calc((100% - var(--container-page)) / 2 + var(--spacing-gutter))
+  );
+}
+
+/* Matching scroll-snap and focus-clearance padding for full-bleed horizontal showcase rails */
+@utility scroll-px-bleed-align {
+  scroll-padding-inline: max(
+    var(--spacing-gutter),
+    calc((100% - var(--container-page)) / 2 + var(--spacing-gutter))
+  );
 }
 
 /* ==========================================================================

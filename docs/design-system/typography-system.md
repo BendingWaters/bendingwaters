@@ -32,7 +32,7 @@ All three approved font families are self-hosted automatically by Next.js `16.5.
   - Keep Belleza at `≥ 26px` (`--text-subdisplay` and above) so its flared humanist strokes maintain crisp screen rendering on both light and dark surfaces.
 
 ### Montserrat (`--font-heading` / `font-heading`)
-- **Use for**: Structural headings (`<h3>`–`<h6>`), tracked uppercase `SectionLabel` eyebrows (`+0.14em`), tabular index numerals (`01`–`06`), table headers, and optically calibrated inline emphasis (`<HeadingEmphasis>`) inside Belleza headlines.
+- **Use for**: Structural headings (`<h3>`–`<h6>`), tracked uppercase `SectionLabel` eyebrows (`+0.14em`), tabular index numerals (`01`–`06`), table headers, and optically calibrated inline emphasis (`<HeadingEmphasis>`) inside Belleza headlines. Section labels rely purely on typography, tracking, alignment, and spacing — never decorative horizontal strokes, bars, dots, or geometric shapes (`DEC-026`).
 - **Recommended Weights**: `500` Medium, `600` SemiBold (default for `h3`–`h6` and labels), `700` Bold (sparingly for numeric highlights).
 
 ### Inter (`--font-body` / `font-body`)

@@ -1,0 +1,577 @@
+{
+  "timestamp": "2027-01-01T17:05:27.711Z",
+  "baseUrl": "http://127.0.0.1:3014/",
+  "devRouteProtection": {
+    "/design-system": 404,
+    "/motion-playground": 404
+  },
+  "cwv": {
+    "ttfbMs": 217,
+    "domInteractiveMs": 700,
+    "fcpMs": 1024,
+    "lcpMs": 1068,
+    "cls": 0,
+    "resourceCount": 21,
+    "totalTransferKB": 562,
+    "jsTransferKB": 217,
+    "imgAudit": [
+      {
+        "alt": "Ama-Zuma Group fleet tanker and engineer",
+        "loading": null,
+        "fetchPriority": "high",
+        "complete": true,
+        "naturalWidth": 484
+      },
+      {
+        "alt": "NIDC Foundation institutional Next.js di",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": true,
+        "naturalWidth": 484
+      },
+      {
+        "alt": "OaksPlace Montessori brand identity and ",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": true,
+        "naturalWidth": 484
+      },
+      {
+        "alt": "Exepath Pan-African execution and perfor",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": false,
+        "naturalWidth": 0
+      },
+      {
+        "alt": "Ama-Zuma Group tanker fleet and engineer",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": false,
+        "naturalWidth": 0
+      },
+      {
+        "alt": "OaksPlace Montessori French Immersion pr",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": false,
+        "naturalWidth": 500
+      },
+      {
+        "alt": "Exepath strategic landing page designed ",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": false,
+        "naturalWidth": 0
+      },
+      {
+        "alt": "NIDC Foundation institutional digital pl",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "complete": false,
+        "naturalWidth": 500
+      }
+    ],
+    "ecosystemClickFrameMs": 62.8
+  },
+  "viewports": {
+    "desktop-1920x1080": {
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": 0,
+      "scrollHeight": 11352,
+      "bodyOverflow": "visible"
+    },
+    "desktop-1440x900": {
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": 0,
+      "scrollHeight": 11175,
+      "bodyOverflow": "visible"
+    },
+    "laptop-1280x720": {
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": 0,
+      "scrollHeight": 11032,
+      "bodyOverflow": "visible"
+    },
+    "tablet-1024x768": {
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "overflowX": 0,
+      "scrollHeight": 10933,
+      "bodyOverflow": "visible"
+    },
+    "tablet-768x1024": {
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": 0,
+      "scrollHeight": 13529,
+      "bodyOverflow": "visible"
+    },
+    "mobile-430x932": {
+      "scrollWidth": 430,
+      "innerWidth": 430,
+      "overflowX": 0,
+      "scrollHeight": 13924,
+      "bodyOverflow": "visible"
+    },
+    "mobile-390x844": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": 0,
+      "scrollHeight": 14409,
+      "bodyOverflow": "visible"
+    },
+    "mobile-360x800": {
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": 0,
+      "scrollHeight": 14723,
+      "bodyOverflow": "visible"
+    },
+    "mobile-320x568": {
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "overflowX": 0,
+      "scrollHeight": 15475,
+      "bodyOverflow": "visible"
+    },
+    "mobile-landscape-844x390": {
+      "scrollWidth": 844,
+      "innerWidth": 844,
+      "overflowX": 0,
+      "scrollHeight": 13734,
+      "bodyOverflow": "visible"
+    },
+    "zoom-200pct-640x450": {
+      "scrollWidth": 640,
+      "innerWidth": 640,
+      "overflowX": 0,
+      "scrollHeight": 13455,
+      "bodyOverflow": "visible"
+    }
+  },
+  "domAudit": {
+    "sectionCount": 8,
+    "sections": [
+      {
+        "id": "hero",
+        "surface": "light",
+        "height": 1072,
+        "opacity": "1",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "id": "thesis",
+        "surface": "light",
+        "height": 938,
+        "opacity": "1",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "id": "ecosystem",
+        "surface": "soft",
+        "height": 1146,
+        "opacity": "1",
+        "bg": "rgb(245, 245, 245)"
+      },
+      {
+        "id": "capabilities",
+        "surface": "light",
+        "height": 1870,
+        "opacity": "1",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "id": "selected-work",
+        "surface": "light",
+        "height": 3218,
+        "opacity": "1",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "id": "real-estate-spotlight",
+        "surface": "soft",
+        "height": 1048,
+        "opacity": "1",
+        "bg": "rgb(245, 245, 245)"
+      },
+      {
+        "id": "insights",
+        "surface": "light",
+        "height": 1153,
+        "opacity": "1",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "id": "contact-cta",
+        "surface": "soft",
+        "height": 651,
+        "opacity": "1",
+        "bg": "rgb(245, 245, 245)"
+      }
+    ],
+    "h1Count": 1,
+    "headingCount": 36,
+    "headingSkips": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "We build brands and grow businesses.",
+        "fontSize": "56.32px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Raising zebras, not unicorns.",
+        "fontSize": "51.68px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "The Foundation",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "The Process",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "The Flight",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Five units. One compounding growth flywheel.",
+        "fontSize": "40px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "01BW Marketing CollectiveClient Execution EngineViewing−",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "02BW MediaOwned Media & PublishingInspect+",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "03BW LabsAI, Data & AutomationInspect+",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "04BW AcademyLearning & Capability BuildingInspect+",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "05BW VenturesIncubation & AmplificationInspect+",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Core capabilities. Engineered to turn attention into revenue.",
+        "fontSize": "40px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Brand Strategy & Identity",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Websites & Digital Platforms",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "SEO & AI Search Optimization",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Performance Marketing & Funnels",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Data, AI & Audience Intelligence",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Practical systems for established businesses",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Go-to-market structure for traction-stage teams",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Brand governance and digital infrastructure at scale",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Need an integrated scope across multiple disciplines?",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Selected work. Real platforms and brands built for African organisations.",
+        "fontSize": "40px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Ama-Zuma Group",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "OaksPlace Montessori",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Exepath",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "NIDC Foundation",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Real estate marketing engineered for qualified property demand.",
+        "fontSize": "40px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Estate Branding & Launch Positioning",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Property Websites, SEO & AI Search",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "Qualified Demand & Conversion Funnels",
+        "fontSize": "24px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Insights and playbooks. Practical frameworks grounded in African markets.",
+        "fontSize": "40px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "What Is AI Search Optimization?",
+        "fontSize": "32.08px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "What Is Conversion Rate Optimization (CRO)?",
+        "fontSize": "20px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "What Is a Sales Funnel?",
+        "fontSize": "20px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H3",
+        "text": "What Is Performance Marketing?",
+        "fontSize": "20px",
+        "fontFamily": "Montserrat",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H2",
+        "text": "Ready to build growth infrastructure that endures?",
+        "fontSize": "51.68px",
+        "fontFamily": "Belleza",
+        "opacity": "1",
+        "visibility": "visible"
+      }
+    ],
+    "invalidHeadingInButton": 0,
+    "totalMainLinks": 53,
+    "uniqueMainLinks": [
+      "/about",
+      "/ai",
+      "/blog",
+      "/blog/category/real-estate-marketing",
+      "/blog/what-is-a-sales-funnel",
+      "/blog/what-is-ai-search-optimization",
+      "/blog/what-is-cro",
+      "/blog/what-is-performance-marketing",
+      "/contact",
+      "/contact?service=real-estate-marketing",
+      "/ecosystem",
+      "/ecosystem#bw-academy",
+      "/ecosystem#bw-ventures",
+      "/enterprise",
+      "/real-estate-marketing",
+      "/services",
+      "/services/brand-strategy",
+      "/services/performance-marketing",
+      "/services/seo-ai-search",
+      "/services/web-development",
+      "/smb",
+      "/startups",
+      "/work",
+      "/work/ama-zuma-oil-and-gas-brand-refresh-and-website-development",
+      "/work/exepath-strategic-landing-page",
+      "/work/forensic-accounting-website-development",
+      "/work/nidc-foundation-digital-platform",
+      "/work/oaksplace-montessori-brand-digital-experience",
+      "/work/scotts-legal",
+      "/work/studybridge-advisory-study-abroad-website-development",
+      "/work/waterhouse-analytics-brand-development-and-website-design",
+      "mailto:outreach@bendingwaters.africa"
+    ],
+    "deadHashLinksCount": 0,
+    "stuckHiddenElements": 0,
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlColorScheme": "light only",
+    "backdropBlurCount": 0,
+    "brokenImgs": []
+  },
+  "lifecycle": {
+    "afterRapidScroll": {
+      "stuckHiddenAfterRapidScroll": 0,
+      "bodyOverflow": "visible"
+    },
+    "afterBackNav": {
+      "pathname": "/",
+      "h1Text": "We build brands and grow businesses.",
+      "sectionCount": 8,
+      "bodyOverflow": "visible"
+    }
+  },
+  "reducedMotion": {
+    "reducedMotionMatches": true,
+    "hiddenCountOnImmediateLoad": 0
+  },
+  "osDarkMode": {
+    "prefersDarkMatches": true,
+    "bodyBg": "rgb(255, 255, 255)",
+    "colorScheme": "light only"
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

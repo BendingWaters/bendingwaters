@@ -22,7 +22,7 @@ export const MOTION_DURATIONS: Record<MotionDurationKey, number> = {
   standard: 0.42,
   /** Primary WAAW editorial text, content, and curtain reveals (780ms). */
   editorial: 0.78,
-  /** Extended monograph counter-scale and architectural hairline draws (1100ms). */
+  /** Extended monograph counter-scale and signature conduit sequences (1100ms). */
   extended: 1.1,
   /** Flagship coordinated storytelling timelines (1350ms). */
   signature: 1.35,

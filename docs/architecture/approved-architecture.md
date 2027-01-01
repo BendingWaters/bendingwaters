@@ -38,9 +38,9 @@ Use **semantic CSS custom properties / Tailwind v4 `@theme` tokens in `app/globa
 - **Subordinate Monochromatic WCAG AA Helpers**: `--color-text-muted` (`#666666`, `≥ 4.82:1` AA across all light surfaces), `--color-border-strong` (`#737373`, `≥ 4.35:1` WCAG 1.4.11 UI borders), `--color-action-primary-hover` (`#262626`, `15.13:1` AAA with White text), `--color-soft-border` (`#D4D4D4`), `--color-surface-subtle` (`#EBEBEB`). Functional status indicators remain monochromatic by default.
 - **Explicitly Retired UI Colours & Dark Contexts**: **`#FF5722`** (from website UI), **`#FF5500`**, **`#C85C2A`**, default Tailwind `orange-*` (`--color-orange-*: initial;`), dark mode, `prefers-color-scheme: dark`, dark full-width sections, Deep Black `#0A0A0A` hero, and dark navigation overlays. *(Historical `2026-12-30` brand audit records and unmodified company logo files remain preserved.)*
 
-### 2.3 Revised Approved Hero Background & Dual-Reference Synthesis (`DEC-025`, `2026-12-31` — Supersedes `DEC-005`)
-- **Homepage Hero Background**: **Pure White (`#FFFFFF`)** (superseding the `2026-12-30` Deep Black `#0A0A0A` hero direction).
-- **Mandatory Synthesis**: Bending Spoons visual composition, typographic treatment, photography direction, and graphic language (adapted to light-only monochrome) + WAAW Design monochromatic restraint & motion personality + `Belleza`, `Montserrat`, `Inter` typography (always rendering visible SSR `<h1>` at `opacity: 1`). Recorded for Phase 11 (not built during this amendment).
+### 2.3 Revised Approved Hero Direction (`DEC-025` & `DEC-027`, `2026-12-31` — Supersedes `DEC-005` & Bending Spoons Hero Composition)
+- **Homepage Hero Background**: **Pure White (`#FFFFFF`)** (`DEC-025`).
+- **Primary Hero Reference (`DEC-027`)**: **WAAW Design (`https://waaw.design/`)** governs homepage hero visual composition, layout, restrained Belleza typography sizing (`text-hero-editorial`: `36px` mobile → `53–60px` desktop), concise copy, whitespace, slim monochromatic pill CTAs, staggered edge-to-edge verified portfolio showcase strip (`Ama-Zuma Group`, `NIDC Foundation`, `OaksPlace Montessori`, `Exepath` in original full colour), `"bwEditorial"` GSAP motion, and mobile ergonomics — replacing Bending Spoons' hero visual composition while preserving visible SSR `<h1>` & Tile 1 at `opacity: 1`.
 
 ### 2.4 Approved Typography (`DEC-006`)
 - **`--font-display` — Belleza**: Primary display & heading typography (**Regular `400` ONLY**; set `font-synthesis-weight: none`; never artificially synthesise bold weights).
@@ -51,8 +51,8 @@ Use **semantic CSS custom properties / Tailwind v4 `@theme` tokens in `app/globa
 ### 2.5 Approved Creative Direction Matrix (`DEC-007`, Amended `DEC-025`)
 Authoritative source: [approved-creative-direction.md](../creative-direction/approved-creative-direction.md).
 - **Bending Waters Africa**: Authentic brand identity, verified business facts, preserved logo artwork.
-- **WAAW Design**: Light-only monochromatic visual treatment (`#FFFFFF`–`#000000`), light backgrounds, whitespace, layout philosophy, motion personality, signature animation experience, navigation visual concept, portfolio presentation, real estate marketing art direction, blog editorial direction.
-- **Bending Spoons**: Photography direction, typographic treatment, graphic language, hero visual composition, corporate credibility, and *(supporting recommendation adapted with WAAW layouts)* business ecosystem presentation — all adapted to the approved light-only monochromatic palette.
+- **WAAW Design**: Light-only monochromatic visual treatment (`#FFFFFF`–`#000000`), light backgrounds, whitespace, **homepage hero composition/layout/typography sizing/CTAs/media/motion/responsiveness (`DEC-027`)**, layout philosophy, motion personality, signature animation experience, navigation visual concept, portfolio presentation, real estate marketing art direction, blog editorial direction.
+- **Bending Spoons**: General photography direction, typographic treatment, graphic language, corporate credibility, and *(supporting recommendation adapted with WAAW layouts)* business ecosystem presentation — all adapted to the approved light-only monochromatic palette *(superseded for homepage hero visual composition under `DEC-027`)*.
 
 ---
 
@@ -88,7 +88,7 @@ Preserved verbatim from [homepage-blueprint.md](file:///c:/Users/USER/Desktop/be
 | Order | Section ID | Section Name | Light-Only Surface (`DEC-025` Amended `2026-12-31`) | Assigned Creative Reference |
 | :---: | :---: | --- | --- | --- |
 | — | `GL-HEADER` | Global Header & Navigation | Light-Only White (`#FFFFFF`) / Transparent over White | WAAW Design |
-| **1** | `HP-01` | **Hero: Corporate Positioning & First-Screen Conviction** | **Pure White (`#FFFFFF`)** *(supersedes `#0A0A0A`)* | Bending Spoons (Visual/Type/Photo/Graphics) + WAAW (Motion) |
+| **1** | `HP-01` | **Hero: Creative Positioning & Verified Work Preview** | **Pure White (`#FFFFFF`)** *(supersedes `#0A0A0A`)* | **WAAW Design** *(Composition, Sizing, CTAs, Work Strip, Motion — `DEC-027`)* |
 | **2** | `HP-02` | **Brand Thesis, Manifesto & Three-Stage Growth Arc** | Pure White (`#FFFFFF`) + Off White (`#F5F5F5`) inset | Bending Spoons (Type/Credibility) + WAAW (Layout) |
 | **3** | `HP-03` | **The Five-Unit Growth Ecosystem *(Including `BW Labs`)*** | Framed Off-White Inset (`#F5F5F5` + `#E5E5E5` border) | Bending Spoons Clarity + WAAW Layout & **Signature Motion** |
 | **4** | `HP-04` | **Core Capabilities & Buyer Growth Stages** | Pure White (`#FFFFFF`) + Off-White (`#F5F5F5`) brief strip | WAAW (Hairline Ledger) + Bending Spoons (Icons) |

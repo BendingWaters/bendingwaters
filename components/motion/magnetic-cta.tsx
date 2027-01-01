@@ -130,7 +130,7 @@ export function MagneticCta({
       onBlur={handlePointerReset}
       className={cn("inline-flex", className)}
     >
-      <div ref={targetRef} className="inline-flex">
+      <div ref={targetRef} className="inline-flex w-full">
         {children}
       </div>
     </div>

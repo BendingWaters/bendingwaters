@@ -1,6 +1,7 @@
 "use client";
 
 import type { RefObject } from "react";
+import { useRef } from "react";
 import { resolveEase } from "@/lib/motion/easings";
 import { gsap, useGSAP } from "@/lib/motion/gsap";
 import { getRevealFromVars } from "@/lib/motion/presets";
@@ -16,7 +17,7 @@ import type { RevealOptions } from "@/lib/motion/types";
 
 /**
  * Scoped editorial content reveal hook with automatic ScrollTrigger cleanup,
- * responsive mobile damping via gsap.matchMedia(), and reduced-motion bypass.
+ * live responsive breakpoint adaptation via gsap.matchMedia(), and reduced-motion bypass.
  * Uses opacity (never visibility: hidden) so below-fold content remains reachable
  * via keyboard Tab, screen readers, and browser Find-in-Page.
  */
@@ -39,11 +40,21 @@ export function useReveal<T extends HTMLElement = HTMLElement>(
     markers = false,
   } = options;
 
+  const hasRevealedRef = useRef(false);
+  const configSig = `${direction}|${distance ?? ""}|${duration}|${delay}|${ease}|${start}|${once}|${immediate}|${intensity}|${markers}`;
+  const prevConfigSigRef = useRef(configSig);
+
   useGSAP(
     () => {
       ensureScrollTriggerRegistered();
       const element = ref.current;
+      if (prevConfigSigRef.current !== configSig) {
+        hasRevealedRef.current = false;
+        prevConfigSigRef.current = configSig;
+      }
+
       if (!element || disabled || simulateReducedMotion) {
+        hasRevealedRef.current = false;
         return;
       }
 
@@ -59,7 +70,13 @@ export function useReveal<T extends HTMLElement = HTMLElement>(
           const isCompact = Boolean(context.conditions?.isCompact);
           const reduceMotion = Boolean(context.conditions?.reduceMotion);
 
-          if (reduceMotion) {
+          if (reduceMotion || (once && hasRevealedRef.current)) {
+            return;
+          }
+
+          // Skip dead once-only triggers for elements already scrolled past above the viewport
+          if (once && !immediate && element.getBoundingClientRect().bottom < 0) {
+            hasRevealedRef.current = true;
             return;
           }
 
@@ -83,6 +100,11 @@ export function useReveal<T extends HTMLElement = HTMLElement>(
             delay,
             ease: resolveEase(ease),
             clearProps: once ? "transform,opacity" : undefined,
+            onComplete: once
+              ? () => {
+                  hasRevealedRef.current = true;
+                }
+              : undefined,
             scrollTrigger: immediate
               ? undefined
               : {

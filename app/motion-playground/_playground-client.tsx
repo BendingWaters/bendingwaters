@@ -12,7 +12,6 @@ import { Container } from "@/components/layout/container";
 import { EditorialGrid } from "@/components/layout/editorial-grid";
 import { Section } from "@/components/layout/section";
 import { MediaFrame } from "@/components/media/media-frame";
-import { HairlineDraw } from "@/components/motion/hairline-draw";
 import { ImageReveal } from "@/components/motion/image-reveal";
 import { InteractiveCardMotion } from "@/components/motion/interactive-card-motion";
 import { MagneticCta } from "@/components/motion/magnetic-cta";
@@ -181,9 +180,6 @@ export function MotionPlaygroundClient() {
   const editorialDuration = Number(
     (MOTION_DURATIONS.editorial * durationScale).toFixed(2),
   );
-  const extendedDuration = Number(
-    (MOTION_DURATIONS.extended * durationScale).toFixed(2),
-  );
   const elementStagger = Number(
     (MOTION_STAGGERS.element * staggerScale).toFixed(3),
   );
@@ -249,7 +245,7 @@ export function MotionPlaygroundClient() {
         <Container size="standard">
           <div className="space-y-8">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-divider pb-5">
-              <SectionLabel index="09" marker="square" tone="primary">
+              <SectionLabel index="09" tone="primary">
                 Development-Only GSAP Motion Playground · Light-Only Monochromatic
               </SectionLabel>
               <div className="flex flex-wrap items-center gap-4">
@@ -440,7 +436,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="01" marker="bar">
+                  <SectionLabel index="01">
                     Level 02 · Content Reveals
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -506,7 +502,7 @@ export function MotionPlaygroundClient() {
                     markers={showMarkers}
                   >
                     <div className="h-full space-y-2 rounded-frame border border-border bg-surface p-6">
-                      <SectionLabel tone="primary" marker="square">
+                      <SectionLabel tone="primary">
                         direction=&quot;{item.dir}&quot;
                       </SectionLabel>
                       <Heading as="h3" size="h4">
@@ -531,7 +527,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="02" marker="bar">
+                  <SectionLabel index="02">
                     Level 02 · Typography Reveals
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -679,7 +675,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="03" marker="bar">
+                  <SectionLabel index="03">
                     Level 02 · Media &amp; Parallax
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -784,15 +780,15 @@ export function MotionPlaygroundClient() {
         </Section>
 
         {/* ================================================================
-            04. STAGGERED CONTENT, SCROLLTRIGGER & HAIRLINE SVG DRAWS
+            04. STAGGERED CONTENT & SCROLLTRIGGER REPLAY
            ================================================================ */}
         <Section surface="soft" spacing="default">
           <Container size="standard">
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="04" marker="bar">
-                    Level 02 · Staggers &amp; Hairlines
+                  <SectionLabel index="04">
+                    Level 02 · Staggered Groups
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
                     Total stagger spread caps at 0.48s so large capability lists
@@ -801,18 +797,10 @@ export function MotionPlaygroundClient() {
                 </div>
                 <div className="space-y-3">
                   <Heading as="h2" size="h2">
-                    Staggered Groups &amp; Precision Hairline Draws
+                    Staggered Groups &amp; ScrollTrigger Replay
                   </Heading>
                 </div>
               </EditorialGrid>
-
-              <HairlineDraw
-                tone="accent"
-                duration={extendedDuration}
-                ease={ease}
-                simulateReducedMotion={effectiveReducedMotion}
-                markers={showMarkers}
-              />
 
               <StaggerReveal
                 as="ol"
@@ -856,7 +844,7 @@ export function MotionPlaygroundClient() {
               >
                 <div className="flex flex-wrap items-center justify-between gap-4 rounded-frame border border-border bg-surface p-6">
                   <div className="space-y-1">
-                    <SectionLabel tone="muted" marker="square">
+                    <SectionLabel tone="muted">
                       ScrollTrigger `once={"{false}"}` · `start=&quot;top 78%&quot;`
                     </SectionLabel>
                     <Text variant="body-sm" tone="secondary">
@@ -882,7 +870,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="05" marker="bar">
+                  <SectionLabel index="05">
                     Level 01 · Functional &amp; Tactile
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -933,7 +921,7 @@ export function MotionPlaygroundClient() {
               <div className="rounded-frame border border-border bg-surface p-6 text-foreground md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-6">
                   <div className="max-w-xl space-y-2">
-                    <SectionLabel tone="primary" marker="square">
+                    <SectionLabel tone="primary">
                       Isolated Prototype · Magnetic CTA (Desktop Fine-Pointer &lt;= 5px)
                     </SectionLabel>
                     <Text variant="body-sm" tone="secondary">
@@ -974,7 +962,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="06" marker="bar">
+                  <SectionLabel index="06">
                     Phase 10 Foundation
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1007,7 +995,7 @@ export function MotionPlaygroundClient() {
             <div className="space-y-editorial">
               <EditorialGrid variant="asymmetric-4-8" gap="editorial">
                 <div className="space-y-3">
-                  <SectionLabel index="07" marker="bar">
+                  <SectionLabel index="07">
                     Level 03 · Signature Prototypes
                   </SectionLabel>
                   <Text variant="body-sm" tone="muted" measure="narrow">
@@ -1057,7 +1045,7 @@ export function MotionPlaygroundClient() {
           <Container size="standard">
             <EditorialGrid variant="asymmetric-4-8" gap="editorial">
               <div className="space-y-2">
-                <SectionLabel index="08" marker="square" tone="primary">
+                <SectionLabel index="08" tone="primary">
                   Accessibility Guarantee
                 </SectionLabel>
                 <Text variant="body-sm" tone="muted">

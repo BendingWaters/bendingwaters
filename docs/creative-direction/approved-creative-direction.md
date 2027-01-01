@@ -1,8 +1,11 @@
 # Approved Creative Direction — Bending Waters Africa Website Redesign
 
-- **Approval Date**: `2026-12-30` *(Amended `2026-12-31` under **`DEC-025` — Light-Only Monochromatic Design System**)*
+- **Approval Date**: `2026-12-30` *(Amended `2026-12-31` under **`DEC-025` — Light-Only Monochromatic Design System**, **`DEC-026` — Remove Decorative Label Lines**, and **`DEC-027` — WAAW Design Primary Homepage Hero Reference**)*
 - **Status**: **AUTHORITATIVE & APPROVED BY PROJECT OWNER (AMENDED `2026-12-31`)**
-- **Project Owner Amendment Notice (`2026-12-31`, `DEC-025`)**: The project owner has approved a **Light-Only Monochromatic Design System** inspired primarily by **WAAW Design** across all public-facing pages (`#FFFFFF` White primary background & Homepage Hero, `#F5F5F5` Off White, `#E5E5E5` Light Grey, `#A3A3A3` Medium Grey decorative/inactive only, `#525252` Dark Grey, `#171717` Near Black, `#000000` Pure Black primary visual accent; subordinate WCAG AA helpers `#666666`, `#737373`, `#262626`). This amendment **explicitly supersedes** all earlier `2026-12-30` rules below assigning Orange (`#FF5722`) as the website UI accent, Deep Black (`#0A0A0A`) as the homepage hero background, dark section contexts, dark navigation overlays, and light/dark theme switching (`DEC-003`, `DEC-004`, `DEC-005` superseded; historical brand audit and logo files preserved untouched). All other category assignments (Bending Spoons photography/typography/graphics/hero composition/corporate credibility adapted to monochrome; WAAW layout/motion/signature/navigation/portfolio/real-estate/blog), fixed **Belleza / Montserrat / Inter** typography, IA, SEO, accessibility, and motion standards remain active unchanged.
+- **Project Owner Amendments (`2026-12-31`, `DEC-025` / `DEC-026` / `DEC-027`)**:
+  1. **`DEC-025` (Light-Only Monochromatic Design System)**: Approved across all public-facing pages (`#FFFFFF` White primary background & Homepage Hero, `#F5F5F5` Off White, `#E5E5E5` Light Grey, `#A3A3A3` Medium Grey decorative/inactive only, `#525252` Dark Grey, `#171717` Near Black, `#000000` Pure Black primary visual accent; subordinate WCAG AA helpers `#666666`, `#737373`, `#262626`). Explicitly supersedes `#FF5722` orange UI accents, Deep Black `#0A0A0A` hero/dark sections, dark navigation overlays, and theme switching (`DEC-003`/`DEC-004`/`DEC-005` superseded).
+  2. **`DEC-026` (No Decorative Label Lines)**: Permanently prohibits short decorative horizontal lines, bars, strokes, dots, squares, or animated decorative lines accompanying section labels, numbers, eyebrows, or headings.
+  3. **`DEC-027` (WAAW Design Primary Homepage Hero Reference)**: Replaces Bending Spoons with **WAAW Design (`https://waaw.design/`)** as the primary reference for homepage hero visual composition, layout, typography sizing, content arrangement, whitespace, CTA presentation, media/portfolio presentation, animation, and responsive behaviour. Unrelated Bending Spoons category approvals (general photography direction, typographic treatment, graphic language, corporate credibility, and supporting ecosystem recommendation) remain active unchanged.
 - **Governance Effect**: This document (read with the `2026-12-31` Light-Only Monochromatic Amendment) is the single authoritative creative and art direction reference through production launch. Historical `2026-12-30` brand-colour extraction notes are retained below for audit traceability; active UI tokens are governed by [colour-direction.md](colour-direction.md) and [docs/design-system/colour-tokens.md](../design-system/colour-tokens.md).
 - **Technical Stack & Fixed Requirements (Preserved Unchanged)**: Next.js `16.5.3` App Router (root `app/` preserved), React `19.3.1` (RSC default), TypeScript `5.9.3` (`strict: true`), Tailwind CSS `4.3.3`, GSAP `3.15.1`, `@gsap/react` `2.1.2`, `ScrollTrigger`, **Belleza / Montserrat / Inter** via `next/font/google`, SEO-first architecture, `/real-estate-marketing` priority, Blog SEO strategy, GA4/GSC/GTM/Looker Studio readiness, WCAG 2.2 AA, and Core Web Vitals (`LCP ≤ 2.5s`, `INP ≤ 200ms`, `CLS ≤ 0.1`, Lighthouse Performance `≥ 90`, SEO `≥ 95`).
 
@@ -13,9 +16,9 @@
 1. **Original Brand Reference (Authoritative Brand Truth)**: **`https://bendingwaters.africa/`**  
    Sole authoritative source for Bending Waters Africa's authentic brand identity, colours (Orange, Black, White), logo, verified business units, case studies, and company facts.
 2. **Primary Creative & Experiential Reference**: **`https://waaw.design/`**  
-   Primary reference for layout philosophy, motion personality, signature animation experience, navigation visual concept, portfolio presentation, real estate marketing art direction, and blog editorial direction.
+   Primary reference for light-only monochromatic treatment, **homepage hero composition/layout/typography sizing/CTAs/media/motion/responsiveness (`DEC-027`)**, layout philosophy, motion personality, signature animation experience, navigation visual concept, portfolio presentation, real estate marketing art direction, and blog editorial direction.
 3. **Secondary Corporate & Selected Visual Reference**: **`https://bendingspoons.com/`**  
-   Explicitly assigned primary reference for photography direction, typographic treatment, graphic language, hero visual concept, corporate credibility, and (as a supporting recommendation adapted with WAAW layout principles) business ecosystem presentation.
+   Explicitly assigned primary reference for general photography direction, typographic treatment, graphic language, corporate credibility, and (as a supporting recommendation adapted with WAAW layout principles) business ecosystem presentation. *(Superseded for Homepage Hero composition by WAAW Design under `DEC-027`, `2026-12-31`.)*
 
 > **Strict Scope Rule**: Neither reference website may be cloned or applied indiscriminately across the entire site. Each reference governs strictly the design categories assigned to it in the Approved Matrix below.
 
@@ -33,7 +36,7 @@
 | **Layout philosophy** | **WAAW Design** | Explicitly Approved |
 | **Motion personality** | **WAAW Design** | Explicitly Approved |
 | **Signature animation experience** | **WAAW Design** *(original Bending Waters adaptation)* | Explicitly Approved |
-| **Hero visual concept** | **Bending Spoons** *(with WAAW motion/interaction)* | Explicitly Approved |
+| **Hero visual concept, layout, sizing, CTAs, media & motion** | **WAAW Design** *(Supersedes Bending Spoons hero composition — **`DEC-027`, `2026-12-31`**)* | Explicitly Approved *(Amended `2026-12-31`)* |
 | **Navigation visual concept** | **WAAW Design** | Explicitly Approved |
 | **Portfolio presentation** | **WAAW Design** | Explicitly Approved |
 | **Real estate marketing art direction** | **WAAW Design** | Explicitly Approved |
@@ -149,12 +152,14 @@ Never introduce an unrelated dominant colour palette (the superseded Phase 06 pr
 
 ---
 
-## 10. Approved Hero Visual Concept (Visual Composition: Bending Spoons | Motion: WAAW Design | Background: `#FFFFFF` Amended `2026-12-31`)
+## 10. Approved Hero Visual Concept (Primary Reference: WAAW Design | Background: `#FFFFFF` | Amended `2026-12-31` under `DEC-025` & `DEC-027`)
 
-- **Intentional Dual-Reference Synthesis (`DEC-025` Amended `2026-12-31` — Supersedes Deep Black `#0A0A0A` Hero)**:
-  - **Visual Composition (Bending Spoons adapted to Light-Only Monochrome)**: High-conviction, uncluttered, monumental first-screen corporate authority set on a **Pure White (`#FFFFFF`)** background — large **Belleza `<h1>`** headline in Pure Black (`#000000`), disciplined **Montserrat** emphasis where appropriate (never coloured), **Dark Grey (`#525252`)** / **Near Black (`#171717`)** supporting copy, monochromatic CTAs (Pure Black fill with Pure White text + White/Black-bordered secondary CTA), intentional whitespace, and strong photographic composition.
-  - **Motion & Interaction (WAAW Design)**: Refined, fluid WAAW-inspired entrance settle (`bwEditorial` / `power3.out`), subtle monochromatic hairline/curtain motion on secondary media or cues, and crisp tactile CTA feedback—**strictly shipping `<h1>` and LCP visual at `opacity: 1` in SSR HTML** (overriding Bending Spoons' `opacity-0` anti-pattern!).
-- **Non-Cloning Rule**: Never copy Bending Spoons' copy, 2-link header sparsity, or gradient overlay verbatim; always preserve crystal-clear B2B commercial messaging and conversion clarity on desktop (`1280×720` laptop guard) and mobile (`390px`/`360px`).
+- **WAAW-Led Editorial Hero Direction (`DEC-027`, `2026-12-31` — Supersedes Bending Spoons Hero Composition & Deep Black `#0A0A0A` Hero)**:
+  - **Composition & Restraint (WAAW Design)**: Airy, centered editorial composition on **Pure White (`#FFFFFF`)** with generous whitespace, zero horizontal/vertical decorative dividers, and zero competing sidebar or eyebrow clutter — communicating Bending Waters Africa's core proposition quickly while introducing real client craft above the fold.
+  - **Calibrated Typography (Belleza, Montserrat, Inter)**: Restrained hero-specific Belleza `<h1>` scale (`text-hero-editorial`: `36px` mobile → `53–60px` desktop, ~2 sculpted lines, Pure Black `#000000`, `21:1` AAA, visible SSR `opacity: 1`), paired with a single concise `Inter` supporting sentence (`16px–18px`, Dark Grey `#525252`) without globally altering Phase 08's wider heading scale.
+  - **Monochromatic Pill CTAs**: Compact, contemporary WAAW-proportioned pill pair (`44px` accessible height, `14px–15px`) — Pure Black primary pill (`Book a consultation` → `/contact`) and refined bordered light pill (`Explore our work` → `/work`).
+  - **Verified Portfolio Showcase Strip**: Flows immediately below the CTAs into an edge-to-edge staggered horizontal `3:2` showcase featuring authentic verified Bending Waters Africa client work (`Ama-Zuma Group`, `NIDC Foundation`, `OaksPlace Montessori`, `Exepath`) retaining original project colours (no forced grayscale, no glassmorphism) with smooth desktop hover caption reveals, native swipe/rail controls, and LCP-safe WAAW `"bwEditorial"` GSAP choreography.
+- **Non-Cloning Rule**: Never copy WAAW Design's proprietary code, text, images, `#1500b0` cobalt accent, frosted glassmorphism pills, or `General Sans` font; preserve Bending Waters Africa's authentic verified work, light-only monochromatic tokens, and Belleza/Montserrat/Inter identity.
 
 ---
 
@@ -201,7 +206,7 @@ Whenever reference website principles conflict during Phase 07–12 design or en
 1. **Approved Bending Waters Africa brand requirements** *(authentic identity, Orange/Black/White brand palette, verified factual record, logo integrity)*.
 2. **Explicit project owner decisions in this document** *(the Approved Creative Direction Matrix above)*.
 3. **Business objectives, SEO, accessibility (WCAG 2.2 AA), and Core Web Vitals performance requirements**.
-4. **The explicitly assigned reference for the specific design category** *(e.g., Bending Spoons governs Hero visual concept, Typography treatment, Photography, Graphic language, and Corporate credibility; WAAW Design governs Layout, Motion, Signature animation, Navigation, Portfolio, Real Estate, and Blog)*.
+4. **The explicitly assigned reference for the specific design category** *(e.g., WAAW Design governs Homepage Hero composition/sizing/CTAs/media/motion under `DEC-027`, Layout, Motion, Signature animation, Navigation, Portfolio, Real Estate, and Blog; Bending Spoons governs general Photography, Typographic treatment, Graphic language, and Corporate credibility)*.
 5. **WAAW Design** as the general primary creative reference *(never overriding categories explicitly assigned to Bending Spoons!)*.
 6. **Bending Spoons** as the general supporting corporate reference.
 

@@ -1,13 +1,15 @@
 # Homepage Information Architecture & Content Blueprint — `/`
 
 - **Phase**: Phase 07 — SEO-Driven Information Architecture and Website Structure
-- **Date**: `2026-12-30` *(Amended `2026-12-31` under **`DEC-025` — Light-Only Monochromatic Design System**)*
-- **Status**: **APPROVED EIGHT-SECTION HOMEPAGE BLUEPRINT (`DEC-001`, Amended `DEC-025`, `2026-12-31`)** — Authoritative summary in [approved-architecture.md](approved-architecture.md). Preserve this eight-section sequence unless a significant architectural issue is discovered.
-- **Project Owner Surface & Hero Amendment (`2026-12-31`, `DEC-025`)**: The previous `2026-12-30` Deep Black (`#0A0A0A`) Hero background, dark full-width sections (`HP-03`, `HP-06`, `HP-08`, `GL-FOOTER`), and Brand Orange (`#FF5722`) UI accents are **explicitly superseded** by the **Light-Only Monochromatic Design System** (`#FFFFFF` White primary background & Hero, `#F5F5F5` Off White supporting surfaces & framed inset panels, `#E5E5E5` Light Grey dividers, `#525252` Dark Grey supporting copy, `#171717` Near Black body text, `#000000` Pure Black headings, primary actions & visual accents; zero orange UI tokens, zero dark sections). Do **not** implement the production homepage hero until Phase 11.
+- **Date**: `2026-12-30` *(Amended `2026-12-31` under **`DEC-025`** Light-Only Monochromatic & **`DEC-027`** WAAW Primary Hero Reference)*
+- **Status**: **APPROVED EIGHT-SECTION HOMEPAGE BLUEPRINT (`DEC-001`, Amended `DEC-025`/`DEC-027`, `2026-12-31`)** — Authoritative summary in [approved-architecture.md](approved-architecture.md). Preserve this eight-section sequence unless a significant architectural issue is discovered.
+- **Project Owner Surface & Hero Amendments (`2026-12-31`, `DEC-025` & `DEC-027`)**:
+  - **`DEC-025`**: Deep Black (`#0A0A0A`) Hero, dark full-width sections, and Brand Orange (`#FF5722`) UI accents are superseded by the **Light-Only Monochromatic Design System** (`#FFFFFF` / `#F5F5F5` / `#E5E5E5` / `#525252` / `#171717` / `#000000`).
+  - **`DEC-027`**: **WAAW Design (`https://waaw.design/`)** replaces Bending Spoons as the primary creative reference for `HP-01` (centered minimal typography, restrained Belleza `36px–60px` scale, concise 1-sentence value prop, slim pill CTAs, zero dividers/eyebrows/Real Estate sidebar clutter, immediately introducing an edge-to-edge staggered horizontal showcase of verified Bending Waters Africa client work in original full colour). Real Estate Marketing retains 1-click header & Services dropdown discoverability plus its dedicated **`HP-06`** homepage spotlight.
 - **Canonical Origin**: Pending canonical host confirmation (`DEC-018`)
 - **Approved Creative Matrix Alignment**:
-  - **Hero Visual Composition, Typographic Treatment, Photography, Graphic Language, Corporate Credibility**: **Bending Spoons** *(adapted to light-only monochrome)*
-  - **Monochromatic Treatment, Layout Philosophy, Motion Personality, Signature Animation, Navigation, Portfolio, Real Estate Spotlight, Blog Editorial**: **WAAW Design**
+  - **Homepage Hero (`HP-01`), Monochromatic Treatment, Layout Philosophy, Motion Personality, Signature Animation, Navigation, Portfolio, Real Estate Spotlight, Blog Editorial**: **WAAW Design** *(Hero amended under `DEC-027`)*
+  - **General Photography Direction, Typographic Treatment, Graphic Language, Corporate Credibility**: **Bending Spoons** *(adapted to light-only monochrome; superseded for `HP-01` hero composition)*
   - **Business Ecosystem Presentation**: **Bending Spoons, adapted with WAAW Design layout & light-only monochromatic surfaces** *(Supporting recommendation)*
   - **Approved Monochromatic Palette & Fonts (`DEC-025`)**: **White `#FFFFFF`**, **Off White `#F5F5F5`**, **Light Grey `#E5E5E5`**, **Medium Grey `#A3A3A3`** (decorative/inactive only), **Dark Grey `#525252`**, **Near Black `#171717`**, **Pure Black `#000000`** *(WCAG AA helpers `#666666`, `#737373`, `#262626`)* · **Belleza (`400`), Montserrat (variable), Inter (variable)**.
 
@@ -35,32 +37,24 @@ Out of the 14 candidate homepage sections evaluated against verified business ob
 
 ---
 
-## 2. Detailed Hero Section Content Architecture (`HP-01` — Amended `2026-12-31` for Phase 11)
+## 2. Detailed Hero Section Content Architecture (`HP-01` — Amended `2026-12-31` under `DEC-027` for Phase 11 Redesign)
 
-- **Assigned Visual Composition**: **Bending Spoons** (uncluttered, monumental corporate authority on **Pure White `#FFFFFF`**, superseding the `2026-12-30` Deep Black `#0A0A0A` direction under `DEC-025`)
-- **Assigned Motion**: **WAAW Design** (refined `"bwEditorial"` / `power3.out` secondary entrance settle; **strict mandatory SEO override: `<h1>` and LCP anchor render at `opacity: 1` in SSR HTML**)
+- **Primary Hero Reference**: **WAAW Design (`https://waaw.design/`)** on **Pure White (`#FFFFFF`)** *(superseding Bending Spoons hero composition under `DEC-027` and Deep Black `#0A0A0A` under `DEC-025`)*
+- **Motion**: **WAAW Design** (`"bwEditorial"` GSAP choreography via Phase 09 motion system; strict LCP invariant: `<h1>` and Tile 1 render at `opacity: 1` in SSR HTML)
 
-### Recommended Hero Content Structure
-- **Eyebrow Kicker (`Montserrat 600`, uppercase tracked, Pure Black `#000000` / Dark Grey `#525252` with crisp Black hairline bar)**:  
-  `STRATEGIC GROWTH INFRASTRUCTURE · LAGOS, NIGERIA & AFRICA` *[Draft Copy — grounded in verified positioning]*
-- **Primary `<h1>` (`Belleza 400`, Display Hero scale, Pure Black `#000000` `21:1` AAA with optional Montserrat `<HeadingEmphasis>` — zero coloured text accents)**:
-  - **Recommended Primary H1 *(Verified Positioning)***:  
-    `We build strategic growth infrastructure for real business outcomes.`
-  - **Draft Alternative A *(Commercial Clarity Focus — Draft Copy)***:  
-    `Strategic growth infrastructure for ambitious African businesses.`
-  - **Draft Alternative B *(Ecosystem Authority Focus — Draft Copy)***:  
-    `Brand, digital, and growth infrastructure built for businesses across Africa.`
-- **Core Value Proposition (`Inter 400`, `52ch` max-width, Dark Grey `#525252`, `7.81:1` AAA contrast on `#FFFFFF`)**:  
-  *[Draft Copy grounded in verified `/about` & `/` copy]*  
-  `Bending Waters Africa partners with resilient founders, corporate teams, and property developers—uniting brand strategy, conversion websites, performance marketing, SEO, and data intelligence into one accountable growth system.`
-- **Primary CTA**: **`Book a Growth Consultation`** → `/contact` *(Pure Black `#000000` button with Pure White `#FFFFFF` text `21:1` AAA, refined `#262626` hover `15.13:1` AAA)*
-- **Secondary CTA**: **`Explore Selected Work →`** → `/work` *(Crisp White/Transparent button with Pure Black `#000000` text & border, or minimal editorial underline link)* — with clear navigation access to **`Real Estate Marketing`** (`/real-estate-marketing`).
-- **Supporting Trust Anchor (Zero Fabrication)**: Crisp horizontal `#E5E5E5` hairline footer strip inside the hero listing **verified factual anchors only**: `Ikeja, Lagos HQ · Africa & EMEA` · `Five Integrated Growth Units` · `10 Verified Published Case Studies` *(strictly zero unverified client counts, zero `$1B` target claims, zero NP Digital logos, zero `0` SSR counters!)*.
-- **Imagery / Video Requirements**:
-  - Strong, clean authentic Bending Waters Africa photographic composition framed cleanly inside `#FFFFFF` whitespace with subtle `#E5E5E5` framing (selective non-destructive monochrome only where it strengthens art direction; never distort colour-dependent imagery). **Zero heavy autoplay hero video** (eliminating 51.9 MB video bloat).
-- **Navigation Relationship**: Light-only WAAW 3-track header rests cleanly across the top over `#FFFFFF` (verified Pure Black wordmark `public/logo_black.png` + Dark Grey/Pure Black links + Pure Black CTA button), adding a crisp solid `#FFFFFF` background and `#E5E5E5` bottom divider on scroll. Zero dark/light header switching.
-- **Transition Into Next Section (`HP-02`)**: Subtle architectural rhythm via generous whitespace, `#E5E5E5` hairline divider, and soft `#F5F5F5` tonal elevation rather than dark/light contrast flipping.
-- **Mobile Content Hierarchy (`390px` / `360px`)**: Compact sticky white header → Kicker → Balanced Pure Black `Belleza` `<h1>` (`36–42px`, zero overflow) → Concise Dark Grey `Inter` value proposition → Full-width `48px` Primary Pure Black CTA → Secondary monochromatic action → Supporting visual below first screen (`auto` height, no trapped `100vh` void).
+### Approved WAAW-Inspired Hero Content Structure
+- **No Competing Eyebrow, Location Bar, Dividers, or Vertical Sidebar**: Eliminates visual density, horizontal/vertical separators, and competing focal points inside the opening viewport. Ikeja Lagos HQ and verified company details relocate naturally to `HP-02`/`HP-03`/`GL-FOOTER`; **Real Estate Marketing** remains 1-click accessible in the global header (`Real Estate` + `Services` dropdown spotlight) and anchors **`HP-06`**.
+- **Primary `<h1>` (`Belleza 400`, `text-hero-editorial`: `36px` mobile → `53–60px` desktop, ~2 balanced lines, Pure Black `#000000` `21:1` AAA, centered)**:
+  - **Selected Proposed Copy *(Pending Project Owner Sign-Off)***: `We build brands and grow businesses.`
+- **Concise Supporting Copy (`Inter 400`, `text-body`: `16px–18px`, `max-w-xl`, Dark Grey `#525252` `7.81:1` AAA, ~22 words)**:
+  `Bending Waters Africa unites strategy, brand identity, digital platforms, marketing, and technology to turn attention into lasting commercial growth across Africa.`
+- **Slim Monochromatic Pill CTAs (`ButtonLink shape="pill" size="sm"`, `44px` height, centered inline flex row)**:
+  - **Primary CTA**: **`Book a consultation`** → `/contact` *(Pure Black `#000000` pill / Pure White `#FFFFFF` ink `21:1` AAA, wrapped in subtle desktop `<MagneticCta strength={4}>`)*
+  - **Secondary CTA**: **`Explore our work`** → `/work` *(Crisp transparent/white pill with `#737373` → `#000000` border & `#F5F5F5` hover)*
+- **Immediate Verified Portfolio Showcase Strip (Edge-to-Edge `3:2` Staggered Horizontal Rail)**:
+  - Showcases **4 authentic, verified Bending Waters Africa client projects** retaining their genuine original colours (`Ama-Zuma Group`, `NIDC Foundation`, `OaksPlace Montessori`, `Exepath`) linking directly to their `/work/[slug]` monographs, with alternating vertical stagger (`20px–32px`), native swipe/scroll + focus-preserving Previous/Next buttons, non-glassmorphic monochromatic caption pills, and understated `"View all case studies"` footer link (`/work`). Zero autoplay hero videos.
+- **Navigation Relationship**: Light-only WAAW 3-track header rests cleanly across the top over `#FFFFFF` (`scrollY ≤ 16px`), transitioning to solid `#FFFFFF` + `#E5E5E5` bottom rule on scroll.
+- **Mobile Content Hierarchy (`390px` / `360px`)**: Compact sticky white header → Centered 2-line `36px` Belleza `<h1>` → Concise `16px` Inter sentence → Compact centered pill CTAs → Staggered `82vw` `3:2` portfolio strip immediately visible above the fold (Tile 2 peeking right to invite natural horizontal swipe; zero page horizontal overflow; zero trapped `100vh` void).
 
 ---
 
@@ -68,26 +62,22 @@ Out of the 14 candidate homepage sections evaluated against verified business ob
 
 *(Note: Global Header [`GL-HEADER`] and Global Footer [`GL-FOOTER`] are fully specified in [navigation-architecture.md](file:///c:/Users/USER/Desktop/bendingwaters/docs/architecture/navigation-architecture.md).)*
 
-### `HP-01` — Hero: Corporate Positioning & First-Screen Conviction *(Amended `2026-12-31`, `DEC-025`)*
+### `HP-01` — Hero: Creative Positioning & Verified Work Preview *(Amended `2026-12-31`, `DEC-025` & `DEC-027`)*
 - **Position**: 1 of 8 (`#hero`) | **Surface**: **Pure White (`#FFFFFF`)** *(supersedes Deep Black `#0A0A0A`)*
-- **Business Purpose**: Immediately communicate what Bending Waters Africa does, establish executive B2B stature, and drive qualified consultation or work/vertical discovery.
-- **Narrative Purpose**: Opening thesis establishing institutional clarity before unfolding the ecosystem and proof.
-- **Target Audience**: All primary entry visitors (founders, corporate executives, SMB owners, property developers).
-- **Main Message**: Bending Waters Africa builds end-to-end strategic growth infrastructure—not fragmented marketing noise—for real commercial outcomes across Africa.
-- **Proposed Heading**: `<h1>` *We build strategic growth infrastructure for real business outcomes.* *[Verified Copy]*
-- **Supporting Content**: Concise 2-sentence value proposition in Dark Grey (`#525252`) + factual HQ/ecosystem positioning line (no unverified metrics).
-- **Required Imagery / Video**: Single `< 160 KB` authentic editorial photograph (or pure typographic hero fallback at launch); **no video**.
-- **Primary / Secondary CTA**: `Book a Growth Consultation` (`/contact`, Pure Black `#000000` bg / `#FFFFFF` text `21:1`) | `Explore Selected Work →` (`/work`, monochromatic secondary button/editorial link).
-- **Internal Links**: `/contact`, `/work`, `/real-estate-marketing`.
-- **Visual Reference**: **Bending Spoons** (visual composition, typography, graphics adapted to monochrome) + **WAAW Design** (whitespace & motion).
-- **Layout Direction**: Expansive high-contrast white editorial frame protected by WAAW `max-height: 760px` laptop guard; crisp alignment and breathing space.
-- **Motion Direction**: Level 1–2 WAAW subtle `"bwEditorial"` / `power3.out` settle on secondary cues + Pure Black hairline datum draw; `<h1>` and LCP element render at `opacity: 1` immediately in SSR HTML.
-- **Mobile Behaviour**: Vertical stack, `auto` height, full-width `48px` Pure Black primary CTA above fold, zero heavy media blocking LCP.
-- **SEO Contribution**: Single visible SSR `<h1>`, primary commercial relevance (`growth and digital marketing agency in Lagos Nigeria`), fast `LCP ≤ 2.5s`.
-- **Accessibility**: `21:1` Black-on-White headline; `21:1` White-on-Black CTA; `21:1` Pure Black `:focus-visible`; static under `prefers-reduced-motion`.
-- **Analytics Events**: `cta_click` (`cta_location: 'homepage_hero'`).
-- **Required Assets**: Verified Black vector SVG logo (`DEC-009`), authentic hero photograph.
-- **Implementation Complexity**: Low–Medium *(Scheduled for Phase 11 — not built during this amendment)*.
+- **Business Purpose**: Communicate Bending Waters Africa's core brand & growth positioning immediately with editorial restraint while proving authentic execution through real client work right on the first screen.
+- **Proposed Heading**: `<h1>` *We build brands and grow businesses.* *(Proposed copy grounded in verified positioning — `36px` mobile → `53–60px` desktop, `Belleza 400`, 2 balanced lines)*
+- **Supporting Content**: Concise 22-word `Inter` positioning sentence (`16px–18px`, `#525252`) + edge-to-edge staggered horizontal showcase of 4 verified Bending Waters Africa client projects (`Ama-Zuma Group`, `NIDC Foundation`, `OaksPlace Montessori`, `Exepath`) in authentic full colour.
+- **Required Imagery / Video**: 4 verified `3:2` WebP client project plates (`public/images/work/*.webp`, `69–143 KB` each, Tile 1 preloaded with `fetchPriority="high"`); **no video**.
+- **Primary / Secondary CTA**: `Book a consultation` (`/contact`, Pure Black `#000000` pill / `#FFFFFF` ink `21:1`) | `Explore our work` (`/work`, bordered monochromatic pill).
+- **Internal Links**: `/contact`, `/work`, and 4 featured `/work/[slug]` monographs (`Real Estate Marketing` remains 1-click in the global header, Services dropdown spotlight, and dedicated `HP-06` spotlight).
+- **Visual Reference**: **WAAW Design** *(visual composition, layout, typography sizing, whitespace, pill CTAs, staggered portfolio strip, motion, mobile ergonomics — `DEC-027`, superseding Bending Spoons hero composition)*.
+- **Layout Direction**: Centered minimal editorial copy stage (zero horizontal/vertical separators, `auto` height, protected by `@custom-variant short-desktop` `max-height: 820px`) flowing seamlessly into an edge-to-edge staggered `3:2` horizontal work strip (`px-bleed-align` + `scroll-px-bleed-align`).
+- **Motion Direction**: Level 2 WAAW `"bwEditorial"` coordinated entrance (LCP `opacity: 1` invariant on `<h1>` and Tile 1; decoupled from width breakpoints via `hasEnteredRef`) + restrained desktop-only vertical scroll counter-drift (`±14px`) on staggered even tiles + `<MagneticCta strength={4}>` on primary pill.
+- **Mobile Behaviour**: Centered 2-line `36px` Belleza `<h1>`, `16px` copy, slim centered pill CTAs, and `82vw` staggered horizontal work strip visible above the fold (Tile 2 peeking cleanly right; zero horizontal page overflow).
+- **SEO Contribution**: Single visible SSR `<h1>`, clear entity & commercial relevance, direct crawlable links to `/contact`, `/work`, and 4 flagship `/work/[slug]` routes, optimal `LCP ≤ 2.5s`.
+- **Accessibility**: `21:1` Black-on-White headline & primary pill; `44px+` touch targets; semantic `<ul>`/`<li>` showcase list; `aria-disabled` focus-preserving scroll buttons; static under `prefers-reduced-motion`.
+- **Analytics Events**: `cta_click` (`cta_location: 'homepage_hero'`, `'homepage_hero_work_strip'`).
+- **Implementation Status**: **Implemented & Build-Verified in Phase 11 Redesign (`DEC-027`)** — awaiting visual approval before Phase 12.
 
 > **Surface Polarity Note for `HP-02`–`HP-08` (`DEC-025`, `2026-12-31`)**: All remaining section narratives, audiences, SEO contributions, internal links, and analytics hooks below remain active unchanged, with all dark surface assignments (`#0A0A0A`, `#000000`, `#141414`) and orange accents (`#FF5722`, `#C43C0E`) **superseded** by light-only monochromatic surfaces (`surface="light"` `#FFFFFF`, `surface="soft"` `#F5F5F5`, `#E5E5E5` dividers, `#EBEBEB` studio mats, and Pure Black `#000000` primary accents/actions).
 

@@ -1,6 +1,7 @@
 "use client";
 
 import type { RefObject } from "react";
+import { useRef } from "react";
 import { resolveEase } from "@/lib/motion/easings";
 import { gsap, useGSAP } from "@/lib/motion/gsap";
 import { getImageClipVars } from "@/lib/motion/presets";
@@ -40,11 +41,21 @@ export function useImageReveal<T extends HTMLElement = HTMLElement>(
     markers = false,
   } = options;
 
+  const hasRevealedRef = useRef(false);
+  const configSig = `${variant}|${duration}|${delay}|${ease}|${initialScale}|${revealCaption}|${start}|${once}|${immediate}|${intensity}|${markers}`;
+  const prevConfigSigRef = useRef(configSig);
+
   useGSAP(
     () => {
       ensureScrollTriggerRegistered();
       const root = containerRef.current;
+      if (prevConfigSigRef.current !== configSig) {
+        hasRevealedRef.current = false;
+        prevConfigSigRef.current = configSig;
+      }
+
       if (!root || disabled || simulateReducedMotion) {
+        hasRevealedRef.current = false;
         return;
       }
 
@@ -71,7 +82,12 @@ export function useImageReveal<T extends HTMLElement = HTMLElement>(
           const isCompact = Boolean(context.conditions?.isCompact);
           const reduceMotion = Boolean(context.conditions?.reduceMotion);
 
-          if (reduceMotion) {
+          if (reduceMotion || (once && hasRevealedRef.current)) {
+            return;
+          }
+
+          if (once && !immediate && root.getBoundingClientRect().bottom < 0) {
+            hasRevealedRef.current = true;
             return;
           }
 
@@ -93,6 +109,11 @@ export function useImageReveal<T extends HTMLElement = HTMLElement>(
 
           const tl = gsap.timeline({
             delay,
+            onComplete: once
+              ? () => {
+                  hasRevealedRef.current = true;
+                }
+              : undefined,
             scrollTrigger: immediate
               ? undefined
               : {
@@ -143,7 +164,7 @@ export function useImageReveal<T extends HTMLElement = HTMLElement>(
             );
           }
 
-          if (innerMedia) {
+          if (innerMedia && resolvedScale !== 1) {
             tl.from(
               innerMedia,
               {

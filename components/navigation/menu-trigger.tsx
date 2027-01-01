@@ -34,7 +34,7 @@ export function MenuTrigger({
       tabIndex={tabIndex}
       onClick={onClick}
       className={cn(
-        "group inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-3 rounded-subtle border border-border-strong bg-transparent px-3.5 py-2 font-body text-body-sm font-medium text-foreground transition-colors duration-base ease-editorial hover:border-foreground hover:bg-surface cursor-pointer",
+        "group inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2.5 rounded-full border border-border-strong bg-transparent px-4 py-2 font-body text-body-sm font-medium text-foreground transition-colors duration-base ease-editorial hover:border-foreground hover:bg-surface cursor-pointer",
         className,
       )}
     >

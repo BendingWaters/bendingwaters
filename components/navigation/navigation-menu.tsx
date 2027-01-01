@@ -60,12 +60,11 @@ export function NavigationMenu({
       aria-hidden={!isOpen}
       inert={!isOpen}
       data-surface="light"
-      style={{ paddingRight: "var(--scrollbar-compensation, 0px)" }}
-      className="invisible fixed inset-0 z-modal flex h-screen supports-[height:100dvh]:h-dvh flex-col bg-background text-foreground opacity-0 lg:hidden"
+      className="invisible fixed inset-0 z-modal flex h-screen supports-[height:100dvh]:h-dvh flex-col bg-background pr-scrollbar-safe text-foreground opacity-0 lg:hidden"
     >
-      <h2 id={headingId} className="sr-only">
+      <p id={headingId} className="sr-only">
         Site navigation
-      </h2>
+      </p>
 
       {/* Overlay Top Bar (mirrors light header height & alignment cleanly) */}
       <div
@@ -234,15 +233,15 @@ export function NavigationMenu({
       {/* Pinned Bottom Conversion & Verified Contact Bar (Subtle Off-White Grounding) */}
       <div
         data-mobile-nav-footer=""
-        className="shrink-0 border-t border-divider bg-surface py-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
+        className="shrink-0 border-t border-divider bg-surface pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
       >
         <Container size="standard" className="space-y-3">
           <ButtonLink
             href={HEADER_PRIMARY_CTA.href}
             variant="primary"
+            shape="pill"
             size="md"
             fullWidth
-            arrow="right"
             tabIndex={isOpen ? undefined : -1}
             data-cta-location="mobile_nav_sheet"
             onClick={(event) => onLinkClick(event, HEADER_PRIMARY_CTA.href)}
